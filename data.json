@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-11-29T03:26:00.770343+00:00",
+    "updated_at": "2026-11-30T03:53:23.462746+00:00",
     "total_items": 27,
     "sources_scraped": [
-      "hf_papers",
-      "github"
+      "github",
+      "hf_papers"
     ],
     "version": "1.0"
   },
@@ -18,14 +18,14 @@
     {
       "label": "watch",
       "labelText": "值得关注",
-      "title": "Benchmark 刷新频率加快",
-      "text": "模型性能天花板持续提升，但实际应用差距仍待验证"
+      "title": "AI 视频生成竞赛加速",
+      "text": "多家公司发布视频生成模型，质量和速度都在快速提升"
     },
     {
-      "label": "hype",
-      "labelText": "Hype 预警",
-      "title": "AI 产品同质化严重",
-      "text": "大量包装类 AI 产品涌现，核心差异化不足"
+      "label": "watch",
+      "labelText": "值得关注",
+      "title": "Benchmark 刷新频率加快",
+      "text": "模型性能天花板持续提升，但实际应用差距仍待验证"
     },
     {
       "label": "real",
@@ -48,9 +48,9 @@
   ],
   "cover": [
     {
-      "id": "26115d5a95e0",
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security…",
+      "id": "49badaa59df7",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -60,105 +60,75 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Coding",
-        "Open Source"
+        "Infra",
+        "Policy"
       ],
-      "read_url": "https://huggingface.co/papers/2611.27112",
+      "read_url": "https://huggingface.co/papers/2611.34703",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.27112",
-      "why_it_matters": "Markdown Is Not a Firewall 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 Markdown Is Not a Firewall 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2611.34703",
+      "why_it_matters": "Maco-RL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Maco-RL 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
-        "knowledge_value": 3,
+        "knowledge_value": 5,
         "marketing_value": 5,
-        "forkability": 5,
+        "forkability": 3,
         "engageability": 5,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:25:58.408127+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330768+00:00"
     },
     {
-      "id": "b666a975d3ca",
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-      "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a…",
+      "id": "17851e8e4ce1",
+      "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+      "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing…",
       "source": "hf_papers",
       "tags": [
         "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Benchmark",
-        "Open Source"
-      ],
-      "read_url": "https://huggingface.co/papers/2611.31619",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.31619",
-      "why_it_matters": "What a Forecasting… 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 What a Forecasting… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 5,
-        "engageability": 5,
-        "total": 18
-      },
-      "scraped_at": "2026-11-29T03:25:58.408654+00:00"
-    },
-    {
-      "id": "8c6e83647a46",
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent"
-      ],
-      "read_url": "https://huggingface.co/papers/2611.30483",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.30483",
-      "why_it_matters": "When an AI agent makes a… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 When an AI agent makes a… 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 7,
-        "total": 18
-      },
-      "scraped_at": "2026-11-29T03:25:58.408795+00:00"
-    },
-    {
-      "id": "52d9c0f359ac",
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments,…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
       ],
       "geo_tags": [
         "US"
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Agent",
-        "Benchmark"
+        "Video",
+        "Image"
       ],
-      "read_url": "https://huggingface.co/papers/2611.34232",
+      "read_url": "https://huggingface.co/papers/2611.35430",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.34232",
-      "why_it_matters": "OS-Omni 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 OS-Omni 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2611.35430",
+      "why_it_matters": "TACO-Zero 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "用通俗语言解读 TACO-Zero，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 18
+      },
+      "scraped_at": "2026-11-30T03:53:21.331007+00:00"
+    },
+    {
+      "id": "dc5868899f1a",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Infra"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.24578",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.24578",
+      "why_it_matters": "BaseRSI 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "写 BaseRSI 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 7,
@@ -166,12 +136,12 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:25:58.408975+00:00"
+      "scraped_at": "2026-11-30T03:53:21.331227+00:00"
     },
     {
       "id": "74291b35a2dd",
       "title": "nginx/nginx",
-      "summary": "[C] The official NGINX Open Source repository. · 135 stars today",
+      "summary": "[C] The official NGINX Open Source repository. · 94 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -192,12 +162,12 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:26:00.078138+00:00"
+      "scraped_at": "2026-11-30T03:53:22.906497+00:00"
     },
     {
       "id": "b6b1fe318044",
       "title": "openvinotoolkit/openvino",
-      "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 113 stars today",
+      "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 101 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -219,12 +189,40 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:26:00.078388+00:00"
+      "scraped_at": "2026-11-30T03:53:22.906780+00:00"
     },
     {
-      "id": "b81d99d4912e",
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when…",
+      "id": "67b553d96c9c",
+      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+      "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Image"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.30728",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.30728",
+      "why_it_matters": "Same Seed, Different Picture?… 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "用通俗语言解读 Same Seed, Different Picture?…，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-11-30T03:53:21.330488+00:00"
+    },
+    {
+      "id": "ac16e88f65f8",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -234,28 +232,27 @@
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Image",
-        "Infra"
+        "Benchmark"
       ],
-      "read_url": "https://huggingface.co/papers/2611.33885",
+      "read_url": "https://huggingface.co/papers/2611.36088",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.33885",
-      "why_it_matters": "LayoutRecall 是可以直接用的工具，能立刻提升你的工作效率",
-      "content_angle": "实测 LayoutRecall 做一个具体任务，发帖「这个 AI 工具能帮你省多少时间」",
+      "engage_url": "https://huggingface.co/papers/2611.36088",
+      "why_it_matters": "LongWM-Bench 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 LongWM-Bench，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
+        "knowledge_value": 5,
+        "marketing_value": 3,
         "forkability": 3,
-        "engageability": 3,
+        "engageability": 5,
         "total": 16
       },
-      "scraped_at": "2026-11-29T03:25:58.407772+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330594+00:00"
     },
     {
-      "id": "a30ca2f47d60",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the…",
+      "id": "d13537d4a40f",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -265,15 +262,14 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Robotics",
-        "Policy"
+        "Search"
       ],
-      "read_url": "https://huggingface.co/papers/2611.32238",
+      "read_url": "https://huggingface.co/papers/2611.25214",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.32238",
-      "why_it_matters": "Boundary-Aware Policy… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Boundary-Aware Policy… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2611.25214",
+      "why_it_matters": "Steering Automated Scientific… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Steering Automated Scientific… 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -281,15 +277,15 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-11-29T03:25:58.408855+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330846+00:00"
     }
   ],
   "sections": {
     "models": [
       {
-        "id": "26115d5a95e0",
-        "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-        "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security…",
+        "id": "49badaa59df7",
+        "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+        "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -299,28 +295,88 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Coding",
-          "Open Source"
+          "Infra",
+          "Policy"
         ],
-        "read_url": "https://huggingface.co/papers/2611.27112",
+        "read_url": "https://huggingface.co/papers/2611.34703",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.27112",
-        "why_it_matters": "Markdown Is Not a Firewall 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 Markdown Is Not a Firewall 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "engage_url": "https://huggingface.co/papers/2611.34703",
+        "why_it_matters": "Maco-RL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Maco-RL 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
-          "knowledge_value": 3,
+          "knowledge_value": 5,
           "marketing_value": 5,
-          "forkability": 5,
+          "forkability": 3,
           "engageability": 5,
           "total": 18
         },
-        "scraped_at": "2026-11-29T03:25:58.408127+00:00"
+        "scraped_at": "2026-11-30T03:53:21.330768+00:00"
       },
       {
-        "id": "b666a975d3ca",
-        "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-        "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a…",
+        "id": "17851e8e4ce1",
+        "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+        "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing…",
+        "source": "hf_papers",
+        "tags": [
+          "model"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Video",
+          "Image"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.35430",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.35430",
+        "why_it_matters": "TACO-Zero 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+        "content_angle": "用通俗语言解读 TACO-Zero，发帖「一句话看懂今天的 AI 论文」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 5,
+          "total": 18
+        },
+        "scraped_at": "2026-11-30T03:53:21.331007+00:00"
+      },
+      {
+        "id": "dc5868899f1a",
+        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+        "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
+          "Infra"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.24578",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.24578",
+        "why_it_matters": "BaseRSI 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+        "content_angle": "写 BaseRSI 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-11-30T03:53:21.331227+00:00"
+      },
+      {
+        "id": "67b553d96c9c",
+        "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+        "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not…",
         "source": "hf_papers",
         "tags": [
           "model"
@@ -328,28 +384,57 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
-          "Benchmark",
-          "Open Source"
+          "Image"
         ],
-        "read_url": "https://huggingface.co/papers/2611.31619",
+        "read_url": "https://huggingface.co/papers/2611.30728",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.31619",
-        "why_it_matters": "What a Forecasting… 降低了定制模型的门槛，小团队也能训练专属 AI",
-        "content_angle": "写 What a Forecasting… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+        "engage_url": "https://huggingface.co/papers/2611.30728",
+        "why_it_matters": "Same Seed, Different Picture?… 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+        "content_angle": "用通俗语言解读 Same Seed, Different Picture?…，发帖「一句话看懂今天的 AI 论文」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 16
+        },
+        "scraped_at": "2026-11-30T03:53:21.330488+00:00"
+      },
+      {
+        "id": "ac16e88f65f8",
+        "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+        "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks…",
+        "source": "hf_papers",
+        "tags": [
+          "model"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Benchmark"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.36088",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.36088",
+        "why_it_matters": "LongWM-Bench 提供了新的评估标准，帮助判断哪些模型真正好用",
+        "content_angle": "用通俗语言解读 LongWM-Bench，发帖「一句话看懂今天的 AI 论文」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 3,
-          "forkability": 5,
+          "forkability": 3,
           "engageability": 5,
-          "total": 18
+          "total": 16
         },
-        "scraped_at": "2026-11-29T03:25:58.408654+00:00"
+        "scraped_at": "2026-11-30T03:53:21.330594+00:00"
       },
       {
-        "id": "8c6e83647a46",
-        "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-        "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what…",
+        "id": "d13537d4a40f",
+        "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+        "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -358,108 +443,71 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
-          "Agent"
+          "Agent",
+          "Search"
         ],
-        "read_url": "https://huggingface.co/papers/2611.30483",
+        "read_url": "https://huggingface.co/papers/2611.25214",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.30483",
-        "why_it_matters": "When an AI agent makes a… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 When an AI agent makes a… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2611.25214",
+        "why_it_matters": "Steering Automated Scientific… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Steering Automated Scientific… 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
-          "knowledge_value": 3,
+          "knowledge_value": 5,
           "marketing_value": 5,
           "forkability": 3,
-          "engageability": 7,
-          "total": 18
+          "engageability": 3,
+          "total": 16
         },
-        "scraped_at": "2026-11-29T03:25:58.408795+00:00"
+        "scraped_at": "2026-11-30T03:53:21.330846+00:00"
       },
       {
-        "id": "52d9c0f359ac",
-        "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments,…",
+        "id": "0eb78d3fd080",
+        "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+        "summary": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while…",
         "source": "hf_papers",
         "tags": [
-          "model",
-          "tool"
+          "model"
         ],
-        "geo_tags": [
-          "US"
-        ],
+        "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
-          "Agent",
+          "Image"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.35700",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.35700",
+        "why_it_matters": "RawMoment 提供了新的评估标准，帮助判断哪些模型真正好用",
+        "content_angle": "用通俗语言解读 RawMoment，发帖「一句话看懂今天的 AI 论文」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 16
+        },
+        "scraped_at": "2026-11-30T03:53:21.330921+00:00"
+      },
+      {
+        "id": "7db59ea57769",
+        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset,…",
+        "source": "hf_papers",
+        "tags": [
+          "model"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
           "Benchmark"
         ],
-        "read_url": "https://huggingface.co/papers/2611.34232",
+        "read_url": "https://huggingface.co/papers/2611.32172",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.34232",
-        "why_it_matters": "OS-Omni 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 OS-Omni 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 5,
-          "marketing_value": 7,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 18
-        },
-        "scraped_at": "2026-11-29T03:25:58.408975+00:00"
-      },
-      {
-        "id": "b81d99d4912e",
-        "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-        "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Image",
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2611.33885",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.33885",
-        "why_it_matters": "LayoutRecall 是可以直接用的工具，能立刻提升你的工作效率",
-        "content_angle": "实测 LayoutRecall 做一个具体任务，发帖「这个 AI 工具能帮你省多少时间」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-11-29T03:25:58.407772+00:00"
-      },
-      {
-        "id": "a30ca2f47d60",
-        "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-        "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent",
-          "Robotics",
-          "Policy"
-        ],
-        "read_url": "https://huggingface.co/papers/2611.32238",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.32238",
-        "why_it_matters": "Boundary-Aware Policy… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Boundary-Aware Policy… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2611.32172",
+        "why_it_matters": "MediaStormBench-CameraLog 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+        "content_angle": "用通俗语言解读 MediaStormBench-CameraLog，发帖「一句话看懂今天的 AI 论文」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 5,
@@ -467,64 +515,7 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-11-29T03:25:58.408855+00:00"
-      },
-      {
-        "id": "e519d2e7d82f",
-        "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-        "summary": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [
-          "Image",
-          "Coding"
-        ],
-        "read_url": "https://huggingface.co/papers/2611.34719",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.34719",
-        "why_it_matters": "Reading, Not Adapting 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-        "content_angle": "拿 Reading, Not Adapting 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-11-29T03:25:58.408916+00:00"
-      },
-      {
-        "id": "195ed7bd9b76",
-        "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-        "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://huggingface.co/papers/2611.30723",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.30723",
-        "why_it_matters": "BiSAT 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
-        "content_angle": "用通俗语言解读 BiSAT，发帖「一句话看懂今天的 AI 论文」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 14
-        },
-        "scraped_at": "2026-11-29T03:25:58.408043+00:00"
+        "scraped_at": "2026-11-30T03:53:21.331093+00:00"
       }
     ],
     "products": [],
@@ -532,7 +523,7 @@
       {
         "id": "74291b35a2dd",
         "title": "nginx/nginx",
-        "summary": "[C] The official NGINX Open Source repository. · 135 stars today",
+        "summary": "[C] The official NGINX Open Source repository. · 94 stars today",
         "source": "github",
         "tags": [
           "repo"
@@ -553,12 +544,12 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-11-29T03:26:00.078138+00:00"
+        "scraped_at": "2026-11-30T03:53:22.906497+00:00"
       },
       {
         "id": "b6b1fe318044",
         "title": "openvinotoolkit/openvino",
-        "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 113 stars today",
+        "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 101 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -580,12 +571,12 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-11-29T03:26:00.078388+00:00"
+        "scraped_at": "2026-11-30T03:53:22.906780+00:00"
       },
       {
         "id": "b518529580bf",
         "title": "mvanhorn/last30days-skill",
-        "summary": "[Python] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · 513 stars today",
+        "summary": "[Python] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · 552 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -607,12 +598,12 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-11-29T03:26:00.078912+00:00"
+        "scraped_at": "2026-11-30T03:53:22.907358+00:00"
       },
       {
         "id": "4d44aba20185",
         "title": "elementalsouls/Claude-BugHunter",
-        "summary": "[Python] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise… · 1,367 stars today",
+        "summary": "[Python] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise… · 1,221 stars today",
         "source": "github",
         "tags": [
           "repo"
@@ -633,12 +624,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-11-29T03:26:00.076602+00:00"
+        "scraped_at": "2026-11-30T03:53:22.904742+00:00"
       },
       {
         "id": "88767f3d91d6",
         "title": "obra/superpowers",
-        "summary": "[Shell] An agentic skills framework & software development methodology that works. · 819 stars today",
+        "summary": "[Shell] An agentic skills framework & software development methodology that works. · 826 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -660,12 +651,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-11-29T03:26:00.076957+00:00"
+        "scraped_at": "2026-11-30T03:53:22.905152+00:00"
       },
       {
         "id": "a2bb9c8e97f4",
         "title": "HKUDS/CLI-Anything",
-        "summary": "[Python] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/ · 561 stars today",
+        "summary": "[Python] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/ · 622 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -687,12 +678,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-11-29T03:26:00.077199+00:00"
+        "scraped_at": "2026-11-30T03:53:22.905438+00:00"
       },
       {
         "id": "1327a377387a",
         "title": "firecrawl/firecrawl",
-        "summary": "[TypeScript] Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. · 717 stars today",
+        "summary": "[TypeScript] Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. · 655 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -714,12 +705,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-11-29T03:26:00.077910+00:00"
+        "scraped_at": "2026-11-30T03:53:22.906235+00:00"
       },
       {
         "id": "6e561ec2b5e9",
         "title": "cathrynlavery/diagram-design",
-        "summary": "[HTML] Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. · 495 stars today",
+        "summary": "[HTML] Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. · 530 stars today",
         "source": "github",
         "tags": [
           "repo"
@@ -740,14 +731,14 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-11-29T03:26:00.078678+00:00"
+        "scraped_at": "2026-11-30T03:53:22.907099+00:00"
       }
     ],
     "tools": [
       {
-        "id": "26115d5a95e0",
-        "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-        "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security…",
+        "id": "49badaa59df7",
+        "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+        "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -757,28 +748,28 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Coding",
-          "Open Source"
+          "Infra",
+          "Policy"
         ],
-        "read_url": "https://huggingface.co/papers/2611.27112",
+        "read_url": "https://huggingface.co/papers/2611.34703",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.27112",
-        "why_it_matters": "Markdown Is Not a Firewall 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 Markdown Is Not a Firewall 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "engage_url": "https://huggingface.co/papers/2611.34703",
+        "why_it_matters": "Maco-RL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Maco-RL 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
-          "knowledge_value": 3,
+          "knowledge_value": 5,
           "marketing_value": 5,
-          "forkability": 5,
+          "forkability": 3,
           "engageability": 5,
           "total": 18
         },
-        "scraped_at": "2026-11-29T03:25:58.408127+00:00"
+        "scraped_at": "2026-11-30T03:53:21.330768+00:00"
       },
       {
-        "id": "8c6e83647a46",
-        "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-        "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what…",
+        "id": "dc5868899f1a",
+        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+        "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -787,46 +778,14 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
-          "Agent"
+          "Infra"
         ],
-        "read_url": "https://huggingface.co/papers/2611.30483",
+        "read_url": "https://huggingface.co/papers/2611.24578",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.30483",
-        "why_it_matters": "When an AI agent makes a… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 When an AI agent makes a… 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 7,
-          "total": 18
-        },
-        "scraped_at": "2026-11-29T03:25:58.408795+00:00"
-      },
-      {
-        "id": "52d9c0f359ac",
-        "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments,…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent",
-          "Benchmark"
-        ],
-        "read_url": "https://huggingface.co/papers/2611.34232",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.34232",
-        "why_it_matters": "OS-Omni 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 OS-Omni 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2611.24578",
+        "why_it_matters": "BaseRSI 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+        "content_angle": "写 BaseRSI 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 7,
@@ -834,12 +793,12 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-11-29T03:25:58.408975+00:00"
+        "scraped_at": "2026-11-30T03:53:21.331227+00:00"
       },
       {
         "id": "b6b1fe318044",
         "title": "openvinotoolkit/openvino",
-        "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 113 stars today",
+        "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 101 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -861,12 +820,12 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-11-29T03:26:00.078388+00:00"
+        "scraped_at": "2026-11-30T03:53:22.906780+00:00"
       },
       {
-        "id": "a30ca2f47d60",
-        "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-        "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the…",
+        "id": "d13537d4a40f",
+        "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+        "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -876,15 +835,14 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Robotics",
-          "Policy"
+          "Search"
         ],
-        "read_url": "https://huggingface.co/papers/2611.32238",
+        "read_url": "https://huggingface.co/papers/2611.25214",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2611.32238",
-        "why_it_matters": "Boundary-Aware Policy… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Boundary-Aware Policy… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2611.25214",
+        "why_it_matters": "Steering Automated Scientific… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Steering Automated Scientific… 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 5,
@@ -892,12 +850,73 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-11-29T03:25:58.408855+00:00"
+        "scraped_at": "2026-11-30T03:53:21.330846+00:00"
+      },
+      {
+        "id": "b8604ae5167b",
+        "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Robotics"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.32016",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.32016",
+        "why_it_matters": "RoboHarness-RL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 RoboHarness-RL 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 16
+        },
+        "scraped_at": "2026-11-30T03:53:21.331164+00:00"
+      },
+      {
+        "id": "3940752030e2",
+        "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.29912",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.29912",
+        "why_it_matters": "SuperNav-1.5 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 SuperNav-1.5 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 16
+        },
+        "scraped_at": "2026-11-30T03:53:21.331306+00:00"
       },
       {
         "id": "b518529580bf",
         "title": "mvanhorn/last30days-skill",
-        "summary": "[Python] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · 513 stars today",
+        "summary": "[Python] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · 552 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -919,26 +938,30 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-11-29T03:26:00.078912+00:00"
+        "scraped_at": "2026-11-30T03:53:22.907358+00:00"
       },
       {
-        "id": "88767f3d91d6",
-        "title": "obra/superpowers",
-        "summary": "[Shell] An agentic skills framework & software development methodology that works. · 819 stars today",
-        "source": "github",
+        "id": "efb198bf8543",
+        "title": "Agent Learning from Single-Feedback Deployment Experience",
+        "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants…",
+        "source": "hf_papers",
         "tags": [
-          "repo",
+          "model",
           "tool"
         ],
-        "geo_tags": [],
+        "geo_tags": [
+          "US"
+        ],
         "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/obra/superpowers",
+        "topic_tags": [
+          "Agent"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.35765",
         "try_url": "",
-        "fork_url": "https://github.com/obra/superpowers",
-        "engage_url": "https://github.com/obra/superpowers/discussions",
-        "why_it_matters": "superpowers 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 superpowers 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.35765",
+        "why_it_matters": "Agent Learning from… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Agent Learning from… 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 5,
@@ -946,34 +969,7 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-11-29T03:26:00.076957+00:00"
-      },
-      {
-        "id": "a2bb9c8e97f4",
-        "title": "HKUDS/CLI-Anything",
-        "summary": "[Python] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/ · 561 stars today",
-        "source": "github",
-        "tags": [
-          "repo",
-          "tool"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/HKUDS/CLI-Anything",
-        "try_url": "",
-        "fork_url": "https://github.com/HKUDS/CLI-Anything",
-        "engage_url": "https://github.com/HKUDS/CLI-Anything/discussions",
-        "why_it_matters": "CLI-Anything 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 CLI-Anything 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 14
-        },
-        "scraped_at": "2026-11-29T03:26:00.077199+00:00"
+        "scraped_at": "2026-11-30T03:53:21.330703+00:00"
       }
     ],
     "discussions": []
@@ -992,38 +988,38 @@
       "title": "📝 可发内容 Top 5",
       "text": "营销价值最高的话题",
       "items": [
-        "「OS-Omni: Benchmarking Generali」—— 录制 OS-Omni 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "「TACO-Zero: Zero-Shot Multi-Ref」—— 用通俗语言解读 TACO-Zero，发帖「一句话看懂今天的 AI 论文」",
+        "「BaseRSI: Recursive Self-Improv」—— 写 BaseRSI 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
         "「openvinotoolkit/openvino」—— 写一篇 openvino 的安装和上手教程，发帖「这个开源项目值得试」",
-        "「LayoutRecall: Preserving Appea」—— 实测 LayoutRecall 做一个具体任务，发帖「这个 AI 工具能帮你省多",
-        "「Reading, Not Adapting: Unlocki」—— 拿 Reading, Not Adapting 生成一组作品截图，发帖「AI 做",
-        "「Markdown Is Not a Firewall: fo」—— 用 Markdown Is Not a Firewall 完成一个实际任务，录屏"
+        "「Same Seed, Different Picture? 」—— 用通俗语言解读 Same Seed, Different Picture?…，发",
+        "「RoboHarness-RL: Agentic Reinfo」—— 录制 RoboHarness-RL 自动完成任务的过程，发帖「AI 自动化实操演"
       ]
     },
     {
       "title": "📸 截图素材建议",
       "text": "可直接截图发社交媒体",
       "items": [
-        "OS-Omni: Benchmarking Gen 的界面/结果截图",
+        "TACO-Zero: Zero-Shot Mult 的界面/结果截图",
+        "BaseRSI: Recursive Self-I 的界面/结果截图",
         "openvinotoolkit/openvino 的界面/结果截图",
-        "LayoutRecall: Preserving  的界面/结果截图",
-        "Reading, Not Adapting: Un 的界面/结果截图"
+        "Same Seed, Different Pict 的界面/结果截图"
       ]
     },
     {
       "title": "⚡ 本周行动建议",
       "text": "基于趋势推荐的 3 个行动",
       "items": [
-        "试用/Fork: OS-Omni: Benchmarking Gen",
-        "深度阅读: What a Forecasting Leader",
+        "试用/Fork: TACO-Zero: Zero-Shot Mult",
+        "深度阅读: Maco-RL: Scaling Agent Ca",
         "在 Reddit 发一篇 AI 工具对比帖"
       ]
     }
   ],
   "all_items": [
     {
-      "id": "26115d5a95e0",
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security…",
+      "id": "49badaa59df7",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -1033,105 +1029,75 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Coding",
-        "Open Source"
+        "Infra",
+        "Policy"
       ],
-      "read_url": "https://huggingface.co/papers/2611.27112",
+      "read_url": "https://huggingface.co/papers/2611.34703",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.27112",
-      "why_it_matters": "Markdown Is Not a Firewall 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 Markdown Is Not a Firewall 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2611.34703",
+      "why_it_matters": "Maco-RL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Maco-RL 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
-        "knowledge_value": 3,
+        "knowledge_value": 5,
         "marketing_value": 5,
-        "forkability": 5,
+        "forkability": 3,
         "engageability": 5,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:25:58.408127+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330768+00:00"
     },
     {
-      "id": "b666a975d3ca",
-      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
-      "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a…",
+      "id": "17851e8e4ce1",
+      "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+      "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing…",
       "source": "hf_papers",
       "tags": [
         "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Benchmark",
-        "Open Source"
-      ],
-      "read_url": "https://huggingface.co/papers/2611.31619",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.31619",
-      "why_it_matters": "What a Forecasting… 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 What a Forecasting… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 5,
-        "engageability": 5,
-        "total": 18
-      },
-      "scraped_at": "2026-11-29T03:25:58.408654+00:00"
-    },
-    {
-      "id": "8c6e83647a46",
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent"
-      ],
-      "read_url": "https://huggingface.co/papers/2611.30483",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.30483",
-      "why_it_matters": "When an AI agent makes a… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 When an AI agent makes a… 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 7,
-        "total": 18
-      },
-      "scraped_at": "2026-11-29T03:25:58.408795+00:00"
-    },
-    {
-      "id": "52d9c0f359ac",
-      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-      "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments,…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
       ],
       "geo_tags": [
         "US"
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Agent",
-        "Benchmark"
+        "Video",
+        "Image"
       ],
-      "read_url": "https://huggingface.co/papers/2611.34232",
+      "read_url": "https://huggingface.co/papers/2611.35430",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.34232",
-      "why_it_matters": "OS-Omni 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 OS-Omni 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2611.35430",
+      "why_it_matters": "TACO-Zero 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "用通俗语言解读 TACO-Zero，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 18
+      },
+      "scraped_at": "2026-11-30T03:53:21.331007+00:00"
+    },
+    {
+      "id": "dc5868899f1a",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Infra"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.24578",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.24578",
+      "why_it_matters": "BaseRSI 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "写 BaseRSI 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 7,
@@ -1139,12 +1105,12 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:25:58.408975+00:00"
+      "scraped_at": "2026-11-30T03:53:21.331227+00:00"
     },
     {
       "id": "74291b35a2dd",
       "title": "nginx/nginx",
-      "summary": "[C] The official NGINX Open Source repository. · 135 stars today",
+      "summary": "[C] The official NGINX Open Source repository. · 94 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1165,12 +1131,12 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:26:00.078138+00:00"
+      "scraped_at": "2026-11-30T03:53:22.906497+00:00"
     },
     {
       "id": "b6b1fe318044",
       "title": "openvinotoolkit/openvino",
-      "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 113 stars today",
+      "summary": "[C++] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference · 101 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1192,12 +1158,40 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-11-29T03:26:00.078388+00:00"
+      "scraped_at": "2026-11-30T03:53:22.906780+00:00"
     },
     {
-      "id": "b81d99d4912e",
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when…",
+      "id": "67b553d96c9c",
+      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+      "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Image"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.30728",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.30728",
+      "why_it_matters": "Same Seed, Different Picture?… 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "用通俗语言解读 Same Seed, Different Picture?…，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-11-30T03:53:21.330488+00:00"
+    },
+    {
+      "id": "ac16e88f65f8",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1207,28 +1201,27 @@
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Image",
-        "Infra"
+        "Benchmark"
       ],
-      "read_url": "https://huggingface.co/papers/2611.33885",
+      "read_url": "https://huggingface.co/papers/2611.36088",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.33885",
-      "why_it_matters": "LayoutRecall 是可以直接用的工具，能立刻提升你的工作效率",
-      "content_angle": "实测 LayoutRecall 做一个具体任务，发帖「这个 AI 工具能帮你省多少时间」",
+      "engage_url": "https://huggingface.co/papers/2611.36088",
+      "why_it_matters": "LongWM-Bench 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 LongWM-Bench，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
+        "knowledge_value": 5,
+        "marketing_value": 3,
         "forkability": 3,
-        "engageability": 3,
+        "engageability": 5,
         "total": 16
       },
-      "scraped_at": "2026-11-29T03:25:58.407772+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330594+00:00"
     },
     {
-      "id": "a30ca2f47d60",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the…",
+      "id": "d13537d4a40f",
+      "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -1238,15 +1231,14 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Robotics",
-        "Policy"
+        "Search"
       ],
-      "read_url": "https://huggingface.co/papers/2611.32238",
+      "read_url": "https://huggingface.co/papers/2611.25214",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.32238",
-      "why_it_matters": "Boundary-Aware Policy… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Boundary-Aware Policy… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2611.25214",
+      "why_it_matters": "Steering Automated Scientific… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Steering Automated Scientific… 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -1254,12 +1246,12 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-11-29T03:25:58.408855+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330846+00:00"
     },
     {
-      "id": "e519d2e7d82f",
-      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-      "summary": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode…",
+      "id": "0eb78d3fd080",
+      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+      "summary": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1267,15 +1259,72 @@
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [
-        "Image",
-        "Coding"
+        "Image"
       ],
-      "read_url": "https://huggingface.co/papers/2611.34719",
+      "read_url": "https://huggingface.co/papers/2611.35700",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.34719",
-      "why_it_matters": "Reading, Not Adapting 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "拿 Reading, Not Adapting 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "engage_url": "https://huggingface.co/papers/2611.35700",
+      "why_it_matters": "RawMoment 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 RawMoment，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-11-30T03:53:21.330921+00:00"
+    },
+    {
+      "id": "7db59ea57769",
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset,…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.32172",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.32172",
+      "why_it_matters": "MediaStormBench-CameraLog 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "用通俗语言解读 MediaStormBench-CameraLog，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-11-30T03:53:21.331093+00:00"
+    },
+    {
+      "id": "b8604ae5167b",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent",
+        "Robotics"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.32016",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.32016",
+      "why_it_matters": "RoboHarness-RL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 RoboHarness-RL 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 7,
@@ -1283,12 +1332,71 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-11-29T03:25:58.408916+00:00"
+      "scraped_at": "2026-11-30T03:53:21.331164+00:00"
+    },
+    {
+      "id": "3940752030e2",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.29912",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.29912",
+      "why_it_matters": "SuperNav-1.5 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 SuperNav-1.5 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-11-30T03:53:21.331306+00:00"
+    },
+    {
+      "id": "b94dc2271c2f",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "summary": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Video"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.35375",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.35375",
+      "why_it_matters": "VideoCoS 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "用通俗语言解读 VideoCoS，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-11-30T03:53:21.331366+00:00"
     },
     {
       "id": "b518529580bf",
       "title": "mvanhorn/last30days-skill",
-      "summary": "[Python] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · 513 stars today",
+      "summary": "[Python] AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · 552 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1310,141 +1418,28 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-11-29T03:26:00.078912+00:00"
+      "scraped_at": "2026-11-30T03:53:22.907358+00:00"
     },
     {
-      "id": "195ed7bd9b76",
-      "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
-      "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2611.30723",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.30723",
-      "why_it_matters": "BiSAT 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
-      "content_angle": "用通俗语言解读 BiSAT，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-11-29T03:25:58.408043+00:00"
-    },
-    {
-      "id": "0add75c41a61",
-      "title": "Revisiting LLMs as Context Engineers",
-      "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [
-        "Meta"
-      ],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2611.30494",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.30494",
-      "why_it_matters": "Revisiting LLMs as Context… 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 Revisiting LLMs as Context…，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 5,
-        "total": 14
-      },
-      "scraped_at": "2026-11-29T03:25:58.408190+00:00"
-    },
-    {
-      "id": "707541ea4123",
-      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-      "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2611.31516",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.31516",
-      "why_it_matters": "InitFree-SfM 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 InitFree-SfM，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-11-29T03:25:58.408274+00:00"
-    },
-    {
-      "id": "8171a92bd649",
-      "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
-      "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor…",
+      "id": "2c8de819b8cf",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "summary": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models,…",
       "source": "hf_papers",
       "tags": [
         "model"
       ],
       "geo_tags": [],
       "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2611.31155",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.31155",
-      "why_it_matters": "So Many Ways to Multiply… 提供了新的评估标准，帮助判断哪些模型真正好用",
-      "content_angle": "用通俗语言解读 So Many Ways to Multiply…，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-11-29T03:25:58.408413+00:00"
-    },
-    {
-      "id": "ebae80c82fc4",
-      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-      "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved. Choosing how to help requires distinguishing an established hazard…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
       "topic_tags": [
+        "Robotics",
         "Policy"
       ],
-      "read_url": "https://huggingface.co/papers/2611.28849",
+      "read_url": "https://huggingface.co/papers/2611.36564",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.28849",
-      "why_it_matters": "Guarding with Judgment 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
-      "content_angle": "用通俗语言解读 Guarding with Judgment，发帖「一句话看懂今天的 AI 论文」",
+      "engage_url": "https://huggingface.co/papers/2611.36564",
+      "why_it_matters": "LEAP 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "用通俗语言解读 LEAP，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 3,
@@ -1452,12 +1447,12 @@
         "engageability": 5,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:25:58.408580+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330165+00:00"
     },
     {
-      "id": "063d7f93142b",
-      "title": "Generation as Reverse Encoding",
-      "summary": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of…",
+      "id": "e8bf56c896a4",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1465,14 +1460,15 @@
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [
-        "Coding"
+        "Robotics",
+        "Policy"
       ],
-      "read_url": "https://huggingface.co/papers/2611.34782",
+      "read_url": "https://huggingface.co/papers/2611.34043",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.34782",
-      "why_it_matters": "Generation as Reverse Encoding 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 Generation as Reverse Encoding 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2611.34043",
+      "why_it_matters": "WISER-RL 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "用通俗语言解读 WISER-RL，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 5,
@@ -1480,12 +1476,73 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:25:58.408739+00:00"
+      "scraped_at": "2026-11-30T03:53:21.330318+00:00"
+    },
+    {
+      "id": "f3b90db6e6fe",
+      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Video"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.35782",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.35782",
+      "why_it_matters": "MaLiang 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "拿 MaLiang 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-11-30T03:53:21.330426+00:00"
+    },
+    {
+      "id": "efb198bf8543",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.35765",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.35765",
+      "why_it_matters": "Agent Learning from… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Agent Learning from… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-11-30T03:53:21.330703+00:00"
     },
     {
       "id": "4d44aba20185",
       "title": "elementalsouls/Claude-BugHunter",
-      "summary": "[Python] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise… · 1,367 stars today",
+      "summary": "[Python] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise… · 1,221 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1506,12 +1563,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.076602+00:00"
+      "scraped_at": "2026-11-30T03:53:22.904742+00:00"
     },
     {
       "id": "88767f3d91d6",
       "title": "obra/superpowers",
-      "summary": "[Shell] An agentic skills framework & software development methodology that works. · 819 stars today",
+      "summary": "[Shell] An agentic skills framework & software development methodology that works. · 826 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1533,12 +1590,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.076957+00:00"
+      "scraped_at": "2026-11-30T03:53:22.905152+00:00"
     },
     {
       "id": "a2bb9c8e97f4",
       "title": "HKUDS/CLI-Anything",
-      "summary": "[Python] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/ · 561 stars today",
+      "summary": "[Python] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/ · 622 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1560,12 +1617,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.077199+00:00"
+      "scraped_at": "2026-11-30T03:53:22.905438+00:00"
     },
     {
       "id": "1327a377387a",
       "title": "firecrawl/firecrawl",
-      "summary": "[TypeScript] Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. · 717 stars today",
+      "summary": "[TypeScript] Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. · 655 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1587,12 +1644,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.077910+00:00"
+      "scraped_at": "2026-11-30T03:53:22.906235+00:00"
     },
     {
       "id": "6e561ec2b5e9",
       "title": "cathrynlavery/diagram-design",
-      "summary": "[HTML] Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. · 495 stars today",
+      "summary": "[HTML] Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. · 530 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1613,12 +1670,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.078678+00:00"
+      "scraped_at": "2026-11-30T03:53:22.907099+00:00"
     },
     {
       "id": "b5325bd34602",
       "title": "google-labs-code/stitch-skills",
-      "summary": "[TypeScript] A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude… · 293 stars today",
+      "summary": "[TypeScript] A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude… · 332 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1640,12 +1697,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.079136+00:00"
+      "scraped_at": "2026-11-30T03:53:22.907622+00:00"
     },
     {
       "id": "9056aa852ac5",
       "title": "mjmirza/app-store-compliance",
-      "summary": "[Shell] Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked… · 908 stars today",
+      "summary": "[Shell] Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked… · 715 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1666,69 +1723,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-11-29T03:26:00.079426+00:00"
-    },
-    {
-      "id": "b0a37d7a2024",
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US",
-        "Europe"
-      ],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2611.30025",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.30025",
-      "why_it_matters": "Damped Atomic Wave… 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 Damped Atomic Wave…，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 12
-      },
-      "scraped_at": "2026-11-29T03:25:58.407932+00:00"
-    },
-    {
-      "id": "b2e62abd1405",
-      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-      "summary": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain. In recent years, tabular foundation…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Search"
-      ],
-      "read_url": "https://huggingface.co/papers/2611.31491",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2611.31491",
-      "why_it_matters": "Pretrained Tabular Features… 提升了 AI 获取和使用外部知识的能力，准确率更高了",
-      "content_angle": "用 Pretrained Tabular Features… 搭一个简单知识库 demo，发帖「10 分钟搭建 AI 知识助手」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 12
-      },
-      "scraped_at": "2026-11-29T03:25:58.408504+00:00"
+      "scraped_at": "2026-11-30T03:53:22.907945+00:00"
     },
     {
       "id": "7784b5b283f4",
       "title": "jingyaogong/minimind",
-      "summary": "[Python] 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. · 395 stars today",
+      "summary": "[Python] 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. · 353 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1749,12 +1749,12 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-11-29T03:26:00.077455+00:00"
+      "scraped_at": "2026-11-30T03:53:22.905714+00:00"
     },
     {
       "id": "db2d87fbfd4c",
       "title": "cursor/plugins",
-      "summary": "[TypeScript] Cursor plugin specification and official plugins · 215 stars today",
+      "summary": "[TypeScript] Cursor plugin specification and official plugins · 175 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1775,7 +1775,7 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-11-29T03:26:00.077690+00:00"
+      "scraped_at": "2026-11-30T03:53:22.905987+00:00"
     }
   ]
 }

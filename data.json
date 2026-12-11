@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T10:59:31.467462+00:00",
+    "updated_at": "2026-12-11T11:53:05.228652+00:00",
     "total_items": 27,
     "sources_scraped": [
-      "hf_papers",
-      "github"
+      "github",
+      "hf_papers"
     ],
     "version": "1.0"
   },
@@ -18,14 +18,14 @@
     {
       "label": "watch",
       "labelText": "值得关注",
-      "title": "AI 工具链整合加速",
-      "text": "从单点工具到完整工作流，AI 开发体验正在被重塑"
+      "title": "AI 视频生成竞赛加速",
+      "text": "多家公司发布视频生成模型，质量和速度都在快速提升"
     },
     {
-      "label": "hype",
-      "labelText": "Hype 预警",
-      "title": "AI 产品同质化严重",
-      "text": "大量包装类 AI 产品涌现，核心差异化不足"
+      "label": "watch",
+      "labelText": "值得关注",
+      "title": "Benchmark 刷新频率加快",
+      "text": "模型性能天花板持续提升，但实际应用差距仍待验证"
     },
     {
       "label": "real",
@@ -48,67 +48,40 @@
   ],
   "cover": [
     {
-      "id": "e631afbfb52e",
-      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-      "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting…",
+      "id": "504938e322c2",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using…",
       "source": "hf_papers",
       "tags": [
-        "model",
-        "tool"
+        "model"
       ],
-      "geo_tags": [],
+      "geo_tags": [
+        "US"
+      ],
       "entity_tags": [],
       "topic_tags": [
-        "Agent",
-        "Search",
+        "Robotics",
         "Infra"
       ],
-      "read_url": "https://huggingface.co/papers/2612.09588",
+      "read_url": "https://huggingface.co/papers/2612.15277",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.09588",
-      "why_it_matters": "MFlashKV 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 MFlashKV 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.15277",
+      "why_it_matters": "Steer-S1 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "写 Steer-S1 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
       "scores": {
-        "knowledge_value": 7,
-        "marketing_value": 9,
+        "knowledge_value": 9,
+        "marketing_value": 3,
         "forkability": 3,
-        "engageability": 3,
-        "total": 22
+        "engageability": 5,
+        "total": 20
       },
-      "scraped_at": "2026-12-10T10:59:30.549224+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108011+00:00"
     },
     {
-      "id": "e7467ff6e87b",
-      "title": "PurpleDoubleD/locally-uncensored",
-      "summary": "[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. · 504 stars today",
-      "source": "github",
-      "tags": [
-        "repo",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "try_url": "",
-      "fork_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "engage_url": "https://github.com/PurpleDoubleD/locally-uncensored/discussions",
-      "why_it_matters": "locally-uncensored 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "拿 locally-uncensored 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 10,
-        "forkability": 5,
-        "engageability": 3,
-        "total": 21
-      },
-      "scraped_at": "2026-12-10T10:59:30.828204+00:00"
-    },
-    {
-      "id": "96a0eb7b0396",
-      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-      "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs…",
+      "id": "8e0c523ae80f",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -120,28 +93,27 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Video",
-        "Coding"
+        "Video"
       ],
-      "read_url": "https://huggingface.co/papers/2612.11425",
+      "read_url": "https://huggingface.co/papers/2612.17336",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.11425",
-      "why_it_matters": "Code2LiveDeck 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 Code2LiveDeck 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2612.17336",
+      "why_it_matters": "Agentic Video Motion Editing… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Agentic Video Motion Editing… 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 9,
         "forkability": 3,
-        "engageability": 3,
-        "total": 18
+        "engageability": 5,
+        "total": 20
       },
-      "scraped_at": "2026-12-10T10:59:30.549095+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108361+00:00"
     },
     {
-      "id": "e45776a58190",
-      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
-      "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores…",
+      "id": "c697f58b778b",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -151,67 +123,78 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Coding"
+        "Coding",
+        "Benchmark",
+        "Open Source"
       ],
-      "read_url": "https://huggingface.co/papers/2612.13801",
+      "read_url": "https://huggingface.co/papers/2612.07307",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.13801",
-      "why_it_matters": "MiniMax Code 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 MiniMax Code 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2612.07307",
+      "why_it_matters": "GoodCodeBench 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 GoodCodeBench 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
       "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
+        "knowledge_value": 5,
+        "marketing_value": 5,
+        "forkability": 5,
+        "engageability": 3,
+        "total": 18
+      },
+      "scraped_at": "2026-12-11T11:53:03.107487+00:00"
+    },
+    {
+      "id": "29016c8f4066",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.40844",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.40844",
+      "why_it_matters": "JARVIS-Bench 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 JARVIS-Bench 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 5,
         "forkability": 3,
         "engageability": 5,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.549161+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108137+00:00"
     },
     {
-      "id": "ca239f7c6458",
-      "title": "langbot-app/LangBot",
-      "summary": "[Python] Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix… · 265 stars today",
-      "source": "github",
+      "id": "7571dfb4a8f6",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing…",
+      "source": "hf_papers",
       "tags": [
-        "repo",
+        "model",
         "tool"
       ],
       "geo_tags": [],
       "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/langbot-app/LangBot",
-      "try_url": "",
-      "fork_url": "https://github.com/langbot-app/LangBot",
-      "engage_url": "https://github.com/langbot-app/LangBot/discussions",
-      "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 9,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 18
-      },
-      "scraped_at": "2026-12-10T10:59:30.825491+00:00"
-    },
-    {
-      "id": "70044c80b285",
-      "title": "magnitudedev/magnitude",
-      "summary": "[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. · 1,598 stars today",
-      "source": "github",
-      "tags": [
-        "repo"
+      "topic_tags": [
+        "Agent",
+        "Search"
       ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/magnitudedev/magnitude",
+      "read_url": "https://huggingface.co/papers/2612.15230",
       "try_url": "",
-      "fork_url": "https://github.com/magnitudedev/magnitude",
-      "engage_url": "https://github.com/magnitudedev/magnitude/discussions",
-      "why_it_matters": "magnitude 是开源的，意味着任何人都可以免费使用、修改和部署",
-      "content_angle": "写一篇 magnitude 的安装和上手教程，发帖「这个开源项目值得试」",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.15230",
+      "why_it_matters": "Rethinking Search Agents… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Rethinking Search Agents… 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 7,
@@ -219,12 +202,12 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.825818+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108549+00:00"
     },
     {
       "id": "d1ac4daa59c5",
       "title": "mksglu/context-mode",
-      "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 114 stars today",
+      "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 469 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -246,12 +229,39 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.826116+00:00"
+      "scraped_at": "2026-12-11T11:53:04.502191+00:00"
+    },
+    {
+      "id": "ca239f7c6458",
+      "title": "langbot-app/LangBot",
+      "summary": "[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with… · 1,555 stars today",
+      "source": "github",
+      "tags": [
+        "repo",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/langbot-app/LangBot",
+      "try_url": "",
+      "fork_url": "https://github.com/langbot-app/LangBot",
+      "engage_url": "https://github.com/langbot-app/LangBot/discussions",
+      "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 9,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 18
+      },
+      "scraped_at": "2026-12-11T11:53:04.502736+00:00"
     },
     {
       "id": "85172ad509a4",
       "title": "forcedotcom/sf-skills",
-      "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 4 stars today",
+      "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 213 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -273,46 +283,46 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.826348+00:00"
+      "scraped_at": "2026-12-11T11:53:04.503651+00:00"
     }
   ],
   "sections": {
     "models": [
       {
-        "id": "e631afbfb52e",
-        "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-        "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting…",
+        "id": "504938e322c2",
+        "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+        "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using…",
         "source": "hf_papers",
         "tags": [
-          "model",
-          "tool"
+          "model"
         ],
-        "geo_tags": [],
+        "geo_tags": [
+          "US"
+        ],
         "entity_tags": [],
         "topic_tags": [
-          "Agent",
-          "Search",
+          "Robotics",
           "Infra"
         ],
-        "read_url": "https://huggingface.co/papers/2612.09588",
+        "read_url": "https://huggingface.co/papers/2612.15277",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.09588",
-        "why_it_matters": "MFlashKV 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 MFlashKV 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.15277",
+        "why_it_matters": "Steer-S1 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+        "content_angle": "写 Steer-S1 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
         "scores": {
-          "knowledge_value": 7,
-          "marketing_value": 9,
+          "knowledge_value": 9,
+          "marketing_value": 3,
           "forkability": 3,
-          "engageability": 3,
-          "total": 22
+          "engageability": 5,
+          "total": 20
         },
-        "scraped_at": "2026-12-10T10:59:30.549224+00:00"
+        "scraped_at": "2026-12-11T11:53:03.108011+00:00"
       },
       {
-        "id": "96a0eb7b0396",
-        "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-        "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs…",
+        "id": "8e0c523ae80f",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -324,28 +334,27 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Video",
-          "Coding"
+          "Video"
         ],
-        "read_url": "https://huggingface.co/papers/2612.11425",
+        "read_url": "https://huggingface.co/papers/2612.17336",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.11425",
-        "why_it_matters": "Code2LiveDeck 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 Code2LiveDeck 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "engage_url": "https://huggingface.co/papers/2612.17336",
+        "why_it_matters": "Agentic Video Motion Editing… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Agentic Video Motion Editing… 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 9,
           "forkability": 3,
-          "engageability": 3,
-          "total": 18
+          "engageability": 5,
+          "total": 20
         },
-        "scraped_at": "2026-12-10T10:59:30.549095+00:00"
+        "scraped_at": "2026-12-11T11:53:03.108361+00:00"
       },
       {
-        "id": "e45776a58190",
-        "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
-        "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores…",
+        "id": "c697f58b778b",
+        "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+        "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -355,27 +364,124 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Coding"
+          "Coding",
+          "Benchmark",
+          "Open Source"
         ],
-        "read_url": "https://huggingface.co/papers/2612.13801",
+        "read_url": "https://huggingface.co/papers/2612.07307",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.13801",
-        "why_it_matters": "MiniMax Code 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 MiniMax Code 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "engage_url": "https://huggingface.co/papers/2612.07307",
+        "why_it_matters": "GoodCodeBench 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 GoodCodeBench 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
+          "knowledge_value": 5,
+          "marketing_value": 5,
+          "forkability": 5,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-12-11T11:53:03.107487+00:00"
+      },
+      {
+        "id": "29016c8f4066",
+        "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+        "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Benchmark"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.40844",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.40844",
+        "why_it_matters": "JARVIS-Bench 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 JARVIS-Bench 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 5,
           "forkability": 3,
           "engageability": 5,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.549161+00:00"
+        "scraped_at": "2026-12-11T11:53:03.108137+00:00"
       },
       {
-        "id": "1d5d6918d166",
-        "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
-        "summary": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from…",
+        "id": "7571dfb4a8f6",
+        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+        "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Search"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.15230",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.15230",
+        "why_it_matters": "Rethinking Search Agents… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Rethinking Search Agents… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 7,
+          "forkability": 5,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-12-11T11:53:03.108549+00:00"
+      },
+      {
+        "id": "1dfd53876715",
+        "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+        "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [
+          "US",
+          "Europe"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Infra"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.16400",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.16400",
+        "why_it_matters": "B-MEM 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 B-MEM 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 16
+        },
+        "scraped_at": "2026-12-11T11:53:03.107391+00:00"
+      },
+      {
+        "id": "7d0c6da7e998",
+        "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+        "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient…",
         "source": "hf_papers",
         "tags": [
           "model"
@@ -387,41 +493,12 @@
         "topic_tags": [
           "Image"
         ],
-        "read_url": "https://huggingface.co/papers/2612.15426",
+        "read_url": "https://huggingface.co/papers/2612.16118",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.15426",
-        "why_it_matters": "Conformal Uncertainty… 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-        "content_angle": "用通俗语言解读 Conformal Uncertainty…，发帖「一句话看懂今天的 AI 论文」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 5,
-          "total": 16
-        },
-        "scraped_at": "2026-12-10T10:59:30.548805+00:00"
-      },
-      {
-        "id": "8b85525ae1f6",
-        "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
-        "summary": "Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent"
-        ],
-        "read_url": "https://huggingface.co/papers/2609.27461",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2609.27461",
-        "why_it_matters": "Invisible in Space, Visible… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Invisible in Space, Visible… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.16118",
+        "why_it_matters": "Towards Trustworthy Change… 是可以直接用的工具，能立刻提升你的工作效率",
+        "content_angle": "用通俗语言解读 Towards Trustworthy Change…，发帖「一句话看懂今天的 AI 论文」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 7,
@@ -429,12 +506,12 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-10T10:59:30.549458+00:00"
+        "scraped_at": "2026-12-11T11:53:03.107829+00:00"
       },
       {
-        "id": "04978f2699af",
-        "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
-        "summary": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives…",
+        "id": "e13f44c5f565",
+        "title": "Flow Model Post-Training as Representation Distribution Matching",
+        "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We…",
         "source": "hf_papers",
         "tags": [
           "model"
@@ -444,168 +521,28 @@
         "topic_tags": [
           "Infra"
         ],
-        "read_url": "https://huggingface.co/papers/2612.10052",
+        "read_url": "https://huggingface.co/papers/2612.16508",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.10052",
-        "why_it_matters": "Training at Long Context via… 降低了定制模型的门槛，小团队也能训练专属 AI",
-        "content_angle": "写 Training at Long Context via… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-        "scores": {
-          "knowledge_value": 7,
-          "marketing_value": 3,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-12-10T10:59:30.549757+00:00"
-      },
-      {
-        "id": "3b9cfe355ac9",
-        "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-        "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.15467",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.15467",
-        "why_it_matters": "MixLoop 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-        "content_angle": "用通俗语言解读 MixLoop，发帖「一句话看懂今天的 AI 论文」",
+        "engage_url": "https://huggingface.co/papers/2612.16508",
+        "why_it_matters": "Flow Model Post-Training as… 降低了定制模型的门槛，小团队也能训练专属 AI",
+        "content_angle": "写 Flow Model Post-Training as… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 3,
           "forkability": 3,
-          "engageability": 5,
-          "total": 16
-        },
-        "scraped_at": "2026-12-10T10:59:30.549848+00:00"
-      },
-      {
-        "id": "3b09143d8713",
-        "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
-        "summary": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Video",
-          "Image",
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.12549",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.12549",
-        "why_it_matters": "WaDi 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-        "content_angle": "拿 WaDi 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
-          "forkability": 3,
           "engageability": 3,
-          "total": 16
+          "total": 14
         },
-        "scraped_at": "2026-12-10T10:59:30.550023+00:00"
+        "scraped_at": "2026-12-11T11:53:03.106847+00:00"
       }
     ],
     "products": [],
     "opensource": [
       {
-        "id": "e7467ff6e87b",
-        "title": "PurpleDoubleD/locally-uncensored",
-        "summary": "[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. · 504 stars today",
-        "source": "github",
-        "tags": [
-          "repo",
-          "tool"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-        "try_url": "",
-        "fork_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-        "engage_url": "https://github.com/PurpleDoubleD/locally-uncensored/discussions",
-        "why_it_matters": "locally-uncensored 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-        "content_angle": "拿 locally-uncensored 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 10,
-          "forkability": 5,
-          "engageability": 3,
-          "total": 21
-        },
-        "scraped_at": "2026-12-10T10:59:30.828204+00:00"
-      },
-      {
-        "id": "ca239f7c6458",
-        "title": "langbot-app/LangBot",
-        "summary": "[Python] Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix… · 265 stars today",
-        "source": "github",
-        "tags": [
-          "repo",
-          "tool"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/langbot-app/LangBot",
-        "try_url": "",
-        "fork_url": "https://github.com/langbot-app/LangBot",
-        "engage_url": "https://github.com/langbot-app/LangBot/discussions",
-        "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 9,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 18
-        },
-        "scraped_at": "2026-12-10T10:59:30.825491+00:00"
-      },
-      {
-        "id": "70044c80b285",
-        "title": "magnitudedev/magnitude",
-        "summary": "[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. · 1,598 stars today",
-        "source": "github",
-        "tags": [
-          "repo"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/magnitudedev/magnitude",
-        "try_url": "",
-        "fork_url": "https://github.com/magnitudedev/magnitude",
-        "engage_url": "https://github.com/magnitudedev/magnitude/discussions",
-        "why_it_matters": "magnitude 是开源的，意味着任何人都可以免费使用、修改和部署",
-        "content_angle": "写一篇 magnitude 的安装和上手教程，发帖「这个开源项目值得试」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
-          "forkability": 5,
-          "engageability": 3,
-          "total": 18
-        },
-        "scraped_at": "2026-12-10T10:59:30.825818+00:00"
-      },
-      {
         "id": "d1ac4daa59c5",
         "title": "mksglu/context-mode",
-        "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 114 stars today",
+        "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 469 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -627,12 +564,39 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.826116+00:00"
+        "scraped_at": "2026-12-11T11:53:04.502191+00:00"
+      },
+      {
+        "id": "ca239f7c6458",
+        "title": "langbot-app/LangBot",
+        "summary": "[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with… · 1,555 stars today",
+        "source": "github",
+        "tags": [
+          "repo",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/langbot-app/LangBot",
+        "try_url": "",
+        "fork_url": "https://github.com/langbot-app/LangBot",
+        "engage_url": "https://github.com/langbot-app/LangBot/discussions",
+        "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 9,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-12-11T11:53:04.502736+00:00"
       },
       {
         "id": "85172ad509a4",
         "title": "forcedotcom/sf-skills",
-        "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 4 stars today",
+        "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 213 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -654,38 +618,12 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.826348+00:00"
+        "scraped_at": "2026-12-11T11:53:04.503651+00:00"
       },
       {
-        "id": "1e657fae4b3a",
-        "title": "elastic/elasticsearch",
-        "summary": "[Java] Free and Open Source, Distributed, RESTful Search Engine · 202 stars today",
-        "source": "github",
-        "tags": [
-          "repo"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/elastic/elasticsearch",
-        "try_url": "",
-        "fork_url": "https://github.com/elastic/elasticsearch",
-        "engage_url": "https://github.com/elastic/elasticsearch/discussions",
-        "why_it_matters": "elasticsearch 提升了 AI 获取和使用外部知识的能力，准确率更高了",
-        "content_angle": "用 elasticsearch 搭一个简单知识库 demo，发帖「10 分钟搭建 AI 知识助手」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
-          "forkability": 5,
-          "engageability": 3,
-          "total": 18
-        },
-        "scraped_at": "2026-12-10T10:59:30.827950+00:00"
-      },
-      {
-        "id": "5024e0d106d8",
-        "title": "NousResearch/hermes-agent",
-        "summary": "[Python] The agent that grows with you · 376 stars today",
+        "id": "32fe5078a749",
+        "title": "cloudflare/security-audit-skill",
+        "summary": "[JavaScript] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · 453 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -694,25 +632,52 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [],
-        "read_url": "https://github.com/NousResearch/hermes-agent",
+        "read_url": "https://github.com/cloudflare/security-audit-skill",
         "try_url": "",
-        "fork_url": "https://github.com/NousResearch/hermes-agent",
-        "engage_url": "https://github.com/NousResearch/hermes-agent/discussions",
-        "why_it_matters": "hermes-agent 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 hermes-agent 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "fork_url": "https://github.com/cloudflare/security-audit-skill",
+        "engage_url": "https://github.com/cloudflare/security-audit-skill/discussions",
+        "why_it_matters": "security-audit-skill 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 security-audit-skill 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
-          "knowledge_value": 5,
+          "knowledge_value": 3,
           "marketing_value": 5,
           "forkability": 3,
           "engageability": 3,
-          "total": 16
+          "total": 14
         },
-        "scraped_at": "2026-12-10T10:59:30.826565+00:00"
+        "scraped_at": "2026-12-11T11:53:04.502509+00:00"
+      },
+      {
+        "id": "f3ed653f7dcd",
+        "title": "KKKKhazix/khazix-skills",
+        "summary": "[Python] 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · 175 stars today",
+        "source": "github",
+        "tags": [
+          "repo",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/KKKKhazix/khazix-skills",
+        "try_url": "",
+        "fork_url": "https://github.com/KKKKhazix/khazix-skills",
+        "engage_url": "https://github.com/KKKKhazix/khazix-skills/discussions",
+        "why_it_matters": "khazix-skills 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 khazix-skills 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 14
+        },
+        "scraped_at": "2026-12-11T11:53:04.503222+00:00"
       },
       {
         "id": "83458cfb6df8",
         "title": "hindsightai/hindsight",
-        "summary": "[Python] Hindsight: Agent Memory That Learns · 1,573 stars today",
+        "summary": "[Python] Hindsight: Agent Memory That Learns · 1,288 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -734,45 +699,38 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-12-10T10:59:30.826776+00:00"
-      }
-    ],
-    "tools": [
+        "scraped_at": "2026-12-11T11:53:04.503441+00:00"
+      },
       {
-        "id": "e631afbfb52e",
-        "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-        "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting…",
-        "source": "hf_papers",
+        "id": "2099a8880bc7",
+        "title": "MiniMax-AI/minimax-code",
+        "summary": "[TypeScript] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints · 413 stars today",
+        "source": "github",
         "tags": [
-          "model",
-          "tool"
+          "repo"
         ],
         "geo_tags": [],
         "entity_tags": [],
-        "topic_tags": [
-          "Agent",
-          "Search",
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.09588",
+        "topic_tags": [],
+        "read_url": "https://github.com/MiniMax-AI/minimax-code",
         "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.09588",
-        "why_it_matters": "MFlashKV 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 MFlashKV 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "fork_url": "https://github.com/MiniMax-AI/minimax-code",
+        "engage_url": "https://github.com/MiniMax-AI/minimax-code/discussions",
+        "why_it_matters": "minimax-code 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 minimax-code 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
-          "knowledge_value": 7,
-          "marketing_value": 9,
+          "knowledge_value": 5,
+          "marketing_value": 3,
           "forkability": 3,
           "engageability": 3,
-          "total": 22
+          "total": 14
         },
-        "scraped_at": "2026-12-10T10:59:30.549224+00:00"
+        "scraped_at": "2026-12-11T11:53:04.503867+00:00"
       },
       {
-        "id": "e7467ff6e87b",
-        "title": "PurpleDoubleD/locally-uncensored",
-        "summary": "[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. · 504 stars today",
+        "id": "ada8167839ac",
+        "title": "MervinPraison/PraisonAI",
+        "summary": "[Python] Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. · 24 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -781,25 +739,27 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [],
-        "read_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "read_url": "https://github.com/MervinPraison/PraisonAI",
         "try_url": "",
-        "fork_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-        "engage_url": "https://github.com/PurpleDoubleD/locally-uncensored/discussions",
-        "why_it_matters": "locally-uncensored 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-        "content_angle": "拿 locally-uncensored 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+        "fork_url": "https://github.com/MervinPraison/PraisonAI",
+        "engage_url": "https://github.com/MervinPraison/PraisonAI/discussions",
+        "why_it_matters": "PraisonAI 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 PraisonAI 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
-          "marketing_value": 10,
-          "forkability": 5,
+          "marketing_value": 5,
+          "forkability": 3,
           "engageability": 3,
-          "total": 21
+          "total": 14
         },
-        "scraped_at": "2026-12-10T10:59:30.828204+00:00"
-      },
+        "scraped_at": "2026-12-11T11:53:04.504088+00:00"
+      }
+    ],
+    "tools": [
       {
-        "id": "96a0eb7b0396",
-        "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-        "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs…",
+        "id": "8e0c523ae80f",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -811,28 +771,27 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Video",
-          "Coding"
+          "Video"
         ],
-        "read_url": "https://huggingface.co/papers/2612.11425",
+        "read_url": "https://huggingface.co/papers/2612.17336",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.11425",
-        "why_it_matters": "Code2LiveDeck 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 Code2LiveDeck 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "engage_url": "https://huggingface.co/papers/2612.17336",
+        "why_it_matters": "Agentic Video Motion Editing… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Agentic Video Motion Editing… 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 9,
           "forkability": 3,
-          "engageability": 3,
-          "total": 18
+          "engageability": 5,
+          "total": 20
         },
-        "scraped_at": "2026-12-10T10:59:30.549095+00:00"
+        "scraped_at": "2026-12-11T11:53:03.108361+00:00"
       },
       {
-        "id": "e45776a58190",
-        "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
-        "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores…",
+        "id": "c697f58b778b",
+        "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+        "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -842,54 +801,91 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Coding"
+          "Coding",
+          "Benchmark",
+          "Open Source"
         ],
-        "read_url": "https://huggingface.co/papers/2612.13801",
+        "read_url": "https://huggingface.co/papers/2612.07307",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.13801",
-        "why_it_matters": "MiniMax Code 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 MiniMax Code 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "engage_url": "https://huggingface.co/papers/2612.07307",
+        "why_it_matters": "GoodCodeBench 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 GoodCodeBench 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 7,
+          "knowledge_value": 5,
+          "marketing_value": 5,
+          "forkability": 5,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-12-11T11:53:03.107487+00:00"
+      },
+      {
+        "id": "29016c8f4066",
+        "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+        "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Benchmark"
+        ],
+        "read_url": "https://huggingface.co/papers/2611.40844",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2611.40844",
+        "why_it_matters": "JARVIS-Bench 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 JARVIS-Bench 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 5,
           "forkability": 3,
           "engageability": 5,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.549161+00:00"
+        "scraped_at": "2026-12-11T11:53:03.108137+00:00"
       },
       {
-        "id": "ca239f7c6458",
-        "title": "langbot-app/LangBot",
-        "summary": "[Python] Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix… · 265 stars today",
-        "source": "github",
+        "id": "7571dfb4a8f6",
+        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+        "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing…",
+        "source": "hf_papers",
         "tags": [
-          "repo",
+          "model",
           "tool"
         ],
         "geo_tags": [],
         "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/langbot-app/LangBot",
+        "topic_tags": [
+          "Agent",
+          "Search"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.15230",
         "try_url": "",
-        "fork_url": "https://github.com/langbot-app/LangBot",
-        "engage_url": "https://github.com/langbot-app/LangBot/discussions",
-        "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.15230",
+        "why_it_matters": "Rethinking Search Agents… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Rethinking Search Agents… 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
-          "marketing_value": 9,
-          "forkability": 3,
+          "marketing_value": 7,
+          "forkability": 5,
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.825491+00:00"
+        "scraped_at": "2026-12-11T11:53:03.108549+00:00"
       },
       {
         "id": "d1ac4daa59c5",
         "title": "mksglu/context-mode",
-        "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 114 stars today",
+        "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 469 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -911,12 +907,39 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.826116+00:00"
+        "scraped_at": "2026-12-11T11:53:04.502191+00:00"
+      },
+      {
+        "id": "ca239f7c6458",
+        "title": "langbot-app/LangBot",
+        "summary": "[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with… · 1,555 stars today",
+        "source": "github",
+        "tags": [
+          "repo",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/langbot-app/LangBot",
+        "try_url": "",
+        "fork_url": "https://github.com/langbot-app/LangBot",
+        "engage_url": "https://github.com/langbot-app/LangBot/discussions",
+        "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 9,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-12-11T11:53:04.502736+00:00"
       },
       {
         "id": "85172ad509a4",
         "title": "forcedotcom/sf-skills",
-        "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 4 stars today",
+        "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 213 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -938,28 +961,32 @@
           "engageability": 3,
           "total": 18
         },
-        "scraped_at": "2026-12-10T10:59:30.826348+00:00"
+        "scraped_at": "2026-12-11T11:53:04.503651+00:00"
       },
       {
-        "id": "8b85525ae1f6",
-        "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
-        "summary": "Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in…",
+        "id": "1dfd53876715",
+        "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+        "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time…",
         "source": "hf_papers",
         "tags": [
           "model",
           "tool"
         ],
-        "geo_tags": [],
+        "geo_tags": [
+          "US",
+          "Europe"
+        ],
         "entity_tags": [],
         "topic_tags": [
-          "Agent"
+          "Agent",
+          "Infra"
         ],
-        "read_url": "https://huggingface.co/papers/2609.27461",
+        "read_url": "https://huggingface.co/papers/2612.16400",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2609.27461",
-        "why_it_matters": "Invisible in Space, Visible… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Invisible in Space, Visible… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.16400",
+        "why_it_matters": "B-MEM 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 B-MEM 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 7,
@@ -967,7 +994,7 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-10T10:59:30.549458+00:00"
+        "scraped_at": "2026-12-11T11:53:03.107391+00:00"
       }
     ],
     "discussions": []
@@ -986,96 +1013,69 @@
       "title": "📝 可发内容 Top 5",
       "text": "营销价值最高的话题",
       "items": [
-        "「PurpleDoubleD/locally-uncensor」—— 拿 locally-uncensored 生成一组作品截图，发帖「AI 做的图/",
-        "「MFlashKV: LLM Model and Storag」—— 录制 MFlashKV 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "「Code2LiveDeck: Agentic Generat」—— 用 Code2LiveDeck 完成一个实际任务，录屏发帖「AI 写代码 vs ",
+        "「Agentic Video Motion Editing w」—— 录制 Agentic Video Motion Editing… 自动完成任务的",
+        "「mksglu/context-mode」—— 用 context-mode 完成一个实际任务，录屏发帖「AI 写代码 vs 人",
         "「langbot-app/LangBot」—— 录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "「mksglu/context-mode」—— 用 context-mode 完成一个实际任务，录屏发帖「AI 写代码 vs 人"
+        "「forcedotcom/sf-skills」—— 录制 sf-skills 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "「Rethinking Search Agents Beyon」—— 录制 Rethinking Search Agents… 自动完成任务的过程，发"
       ]
     },
     {
       "title": "📸 截图素材建议",
       "text": "可直接截图发社交媒体",
       "items": [
-        "PurpleDoubleD/locally-unc 的界面/结果截图",
-        "MFlashKV: LLM Model and S 的界面/结果截图",
-        "Code2LiveDeck: Agentic Ge 的界面/结果截图",
-        "langbot-app/LangBot 的界面/结果截图"
+        "Agentic Video Motion Edit 的界面/结果截图",
+        "mksglu/context-mode 的界面/结果截图",
+        "langbot-app/LangBot 的界面/结果截图",
+        "forcedotcom/sf-skills 的界面/结果截图"
       ]
     },
     {
       "title": "⚡ 本周行动建议",
       "text": "基于趋势推荐的 3 个行动",
       "items": [
-        "试用/Fork: PurpleDoubleD/locally-unc",
-        "深度阅读: MFlashKV: LLM Model and S",
+        "试用/Fork: Agentic Video Motion Edit",
+        "深度阅读: Steer-S1: Scaling World-A",
         "在 Reddit 发一篇 AI 工具对比帖"
       ]
     }
   ],
   "all_items": [
     {
-      "id": "e631afbfb52e",
-      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-      "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting…",
+      "id": "504938e322c2",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using…",
       "source": "hf_papers",
       "tags": [
-        "model",
-        "tool"
+        "model"
       ],
-      "geo_tags": [],
+      "geo_tags": [
+        "US"
+      ],
       "entity_tags": [],
       "topic_tags": [
-        "Agent",
-        "Search",
+        "Robotics",
         "Infra"
       ],
-      "read_url": "https://huggingface.co/papers/2612.09588",
+      "read_url": "https://huggingface.co/papers/2612.15277",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.09588",
-      "why_it_matters": "MFlashKV 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 MFlashKV 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.15277",
+      "why_it_matters": "Steer-S1 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "写 Steer-S1 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
       "scores": {
-        "knowledge_value": 7,
-        "marketing_value": 9,
+        "knowledge_value": 9,
+        "marketing_value": 3,
         "forkability": 3,
-        "engageability": 3,
-        "total": 22
+        "engageability": 5,
+        "total": 20
       },
-      "scraped_at": "2026-12-10T10:59:30.549224+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108011+00:00"
     },
     {
-      "id": "e7467ff6e87b",
-      "title": "PurpleDoubleD/locally-uncensored",
-      "summary": "[TypeScript] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. · 504 stars today",
-      "source": "github",
-      "tags": [
-        "repo",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "try_url": "",
-      "fork_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "engage_url": "https://github.com/PurpleDoubleD/locally-uncensored/discussions",
-      "why_it_matters": "locally-uncensored 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "拿 locally-uncensored 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 10,
-        "forkability": 5,
-        "engageability": 3,
-        "total": 21
-      },
-      "scraped_at": "2026-12-10T10:59:30.828204+00:00"
-    },
-    {
-      "id": "96a0eb7b0396",
-      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
-      "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs…",
+      "id": "8e0c523ae80f",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -1087,28 +1087,27 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Video",
-        "Coding"
+        "Video"
       ],
-      "read_url": "https://huggingface.co/papers/2612.11425",
+      "read_url": "https://huggingface.co/papers/2612.17336",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.11425",
-      "why_it_matters": "Code2LiveDeck 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 Code2LiveDeck 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2612.17336",
+      "why_it_matters": "Agentic Video Motion Editing… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Agentic Video Motion Editing… 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 9,
         "forkability": 3,
-        "engageability": 3,
-        "total": 18
+        "engageability": 5,
+        "total": 20
       },
-      "scraped_at": "2026-12-10T10:59:30.549095+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108361+00:00"
     },
     {
-      "id": "e45776a58190",
-      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
-      "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores…",
+      "id": "c697f58b778b",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -1118,67 +1117,78 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Coding"
+        "Coding",
+        "Benchmark",
+        "Open Source"
       ],
-      "read_url": "https://huggingface.co/papers/2612.13801",
+      "read_url": "https://huggingface.co/papers/2612.07307",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.13801",
-      "why_it_matters": "MiniMax Code 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 MiniMax Code 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2612.07307",
+      "why_it_matters": "GoodCodeBench 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 GoodCodeBench 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
       "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
+        "knowledge_value": 5,
+        "marketing_value": 5,
+        "forkability": 5,
+        "engageability": 3,
+        "total": 18
+      },
+      "scraped_at": "2026-12-11T11:53:03.107487+00:00"
+    },
+    {
+      "id": "29016c8f4066",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2611.40844",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2611.40844",
+      "why_it_matters": "JARVIS-Bench 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 JARVIS-Bench 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 5,
         "forkability": 3,
         "engageability": 5,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.549161+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108137+00:00"
     },
     {
-      "id": "ca239f7c6458",
-      "title": "langbot-app/LangBot",
-      "summary": "[Python] Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix… · 265 stars today",
-      "source": "github",
+      "id": "7571dfb4a8f6",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing…",
+      "source": "hf_papers",
       "tags": [
-        "repo",
+        "model",
         "tool"
       ],
       "geo_tags": [],
       "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/langbot-app/LangBot",
-      "try_url": "",
-      "fork_url": "https://github.com/langbot-app/LangBot",
-      "engage_url": "https://github.com/langbot-app/LangBot/discussions",
-      "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 9,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 18
-      },
-      "scraped_at": "2026-12-10T10:59:30.825491+00:00"
-    },
-    {
-      "id": "70044c80b285",
-      "title": "magnitudedev/magnitude",
-      "summary": "[Rust] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. · 1,598 stars today",
-      "source": "github",
-      "tags": [
-        "repo"
+      "topic_tags": [
+        "Agent",
+        "Search"
       ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/magnitudedev/magnitude",
+      "read_url": "https://huggingface.co/papers/2612.15230",
       "try_url": "",
-      "fork_url": "https://github.com/magnitudedev/magnitude",
-      "engage_url": "https://github.com/magnitudedev/magnitude/discussions",
-      "why_it_matters": "magnitude 是开源的，意味着任何人都可以免费使用、修改和部署",
-      "content_angle": "写一篇 magnitude 的安装和上手教程，发帖「这个开源项目值得试」",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.15230",
+      "why_it_matters": "Rethinking Search Agents… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Rethinking Search Agents… 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 7,
@@ -1186,12 +1196,12 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.825818+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108549+00:00"
     },
     {
       "id": "d1ac4daa59c5",
       "title": "mksglu/context-mode",
-      "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 114 stars today",
+      "summary": "[JavaScript] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,… · 469 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1213,12 +1223,39 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.826116+00:00"
+      "scraped_at": "2026-12-11T11:53:04.502191+00:00"
+    },
+    {
+      "id": "ca239f7c6458",
+      "title": "langbot-app/LangBot",
+      "summary": "[Python] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with… · 1,555 stars today",
+      "source": "github",
+      "tags": [
+        "repo",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/langbot-app/LangBot",
+      "try_url": "",
+      "fork_url": "https://github.com/langbot-app/LangBot",
+      "engage_url": "https://github.com/langbot-app/LangBot/discussions",
+      "why_it_matters": "LangBot 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 LangBot 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 9,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 18
+      },
+      "scraped_at": "2026-12-11T11:53:04.502736+00:00"
     },
     {
       "id": "85172ad509a4",
       "title": "forcedotcom/sf-skills",
-      "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 4 stars today",
+      "summary": "[Python] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. · 213 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1240,272 +1277,45 @@
         "engageability": 3,
         "total": 18
       },
-      "scraped_at": "2026-12-10T10:59:30.826348+00:00"
+      "scraped_at": "2026-12-11T11:53:04.503651+00:00"
     },
     {
-      "id": "1e657fae4b3a",
-      "title": "elastic/elasticsearch",
-      "summary": "[Java] Free and Open Source, Distributed, RESTful Search Engine · 202 stars today",
-      "source": "github",
-      "tags": [
-        "repo"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/elastic/elasticsearch",
-      "try_url": "",
-      "fork_url": "https://github.com/elastic/elasticsearch",
-      "engage_url": "https://github.com/elastic/elasticsearch/discussions",
-      "why_it_matters": "elasticsearch 提升了 AI 获取和使用外部知识的能力，准确率更高了",
-      "content_angle": "用 elasticsearch 搭一个简单知识库 demo，发帖「10 分钟搭建 AI 知识助手」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
-        "forkability": 5,
-        "engageability": 3,
-        "total": 18
-      },
-      "scraped_at": "2026-12-10T10:59:30.827950+00:00"
-    },
-    {
-      "id": "1d5d6918d166",
-      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
-      "summary": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Image"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.15426",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.15426",
-      "why_it_matters": "Conformal Uncertainty… 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 Conformal Uncertainty…，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 5,
-        "total": 16
-      },
-      "scraped_at": "2026-12-10T10:59:30.548805+00:00"
-    },
-    {
-      "id": "8b85525ae1f6",
-      "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
-      "summary": "Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent"
-      ],
-      "read_url": "https://huggingface.co/papers/2609.27461",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2609.27461",
-      "why_it_matters": "Invisible in Space, Visible… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Invisible in Space, Visible… 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-10T10:59:30.549458+00:00"
-    },
-    {
-      "id": "04978f2699af",
-      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
-      "summary": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.10052",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.10052",
-      "why_it_matters": "Training at Long Context via… 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 Training at Long Context via… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-      "scores": {
-        "knowledge_value": 7,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-10T10:59:30.549757+00:00"
-    },
-    {
-      "id": "3b9cfe355ac9",
-      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.15467",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.15467",
-      "why_it_matters": "MixLoop 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 MixLoop，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 5,
-        "total": 16
-      },
-      "scraped_at": "2026-12-10T10:59:30.549848+00:00"
-    },
-    {
-      "id": "3b09143d8713",
-      "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
-      "summary": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Video",
-        "Image",
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.12549",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.12549",
-      "why_it_matters": "WaDi 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "拿 WaDi 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 7,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-10T10:59:30.550023+00:00"
-    },
-    {
-      "id": "5024e0d106d8",
-      "title": "NousResearch/hermes-agent",
-      "summary": "[Python] The agent that grows with you · 376 stars today",
-      "source": "github",
-      "tags": [
-        "repo",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/NousResearch/hermes-agent",
-      "try_url": "",
-      "fork_url": "https://github.com/NousResearch/hermes-agent",
-      "engage_url": "https://github.com/NousResearch/hermes-agent/discussions",
-      "why_it_matters": "hermes-agent 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 hermes-agent 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-10T10:59:30.826565+00:00"
-    },
-    {
-      "id": "8567553ebe51",
-      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
-      "summary": "Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterrupted…",
+      "id": "1dfd53876715",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time…",
       "source": "hf_papers",
       "tags": [
         "model",
         "tool"
       ],
       "geo_tags": [
-        "US"
+        "US",
+        "Europe"
       ],
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Robotics"
+        "Infra"
       ],
-      "read_url": "https://huggingface.co/papers/2612.13810",
+      "read_url": "https://huggingface.co/papers/2612.16400",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.13810",
-      "why_it_matters": "Hy-Embodied-Apexio-1.0 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Hy-Embodied-Apexio-1.0 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.16400",
+      "why_it_matters": "B-MEM 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 B-MEM 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
-        "marketing_value": 5,
+        "marketing_value": 7,
         "forkability": 3,
         "engageability": 3,
-        "total": 14
+        "total": 16
       },
-      "scraped_at": "2026-12-10T10:59:30.549013+00:00"
+      "scraped_at": "2026-12-11T11:53:03.107391+00:00"
     },
     {
-      "id": "42068c7ee586",
-      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
-      "summary": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Benchmark"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.05870",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.05870",
-      "why_it_matters": "The Erasure Index 证明小模型也能跑出好效果，本地部署成本大幅降低",
-      "content_angle": "用通俗语言解读 The Erasure Index，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-10T10:59:30.549296+00:00"
-    },
-    {
-      "id": "e2496c5e0ced",
-      "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
-      "summary": "Text-to-image (T2I) models tuned for mainstream beauty often block users from making raw or ``ugly'' (anti-aesthetic) images, a form of aesthetic censorship. Existing fixes need negative prompts or…",
+      "id": "7d0c6da7e998",
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1517,12 +1327,69 @@
       "topic_tags": [
         "Image"
       ],
-      "read_url": "https://huggingface.co/papers/2612.14375",
+      "read_url": "https://huggingface.co/papers/2612.16118",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.14375",
-      "why_it_matters": "A^2-R1 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "用通俗语言解读 A^2-R1，发帖「一句话看懂今天的 AI 论文」",
+      "engage_url": "https://huggingface.co/papers/2612.16118",
+      "why_it_matters": "Towards Trustworthy Change… 是可以直接用的工具，能立刻提升你的工作效率",
+      "content_angle": "用通俗语言解读 Towards Trustworthy Change…，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-12-11T11:53:03.107829+00:00"
+    },
+    {
+      "id": "e13f44c5f565",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Infra"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.16508",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.16508",
+      "why_it_matters": "Flow Model Post-Training as… 降低了定制模型的门槛，小团队也能训练专属 AI",
+      "content_angle": "写 Flow Model Post-Training as… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:03.106847+00:00"
+    },
+    {
+      "id": "5178c7a2704d",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Image",
+        "Infra"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.16694",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.16694",
+      "why_it_matters": "Edit What Matters 降低了定制模型的门槛，小团队也能训练专属 AI",
+      "content_angle": "在本地跑一下 Edit What Matters，截图发帖「用自己电脑跑 AI 是什么体验」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 5,
@@ -1530,12 +1397,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-10T10:59:30.549380+00:00"
+      "scraped_at": "2026-12-11T11:53:03.107257+00:00"
     },
     {
-      "id": "012ca520fb9e",
-      "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
-      "summary": "A key question in visual world modeling is how to represent objects to predict their motion and interactions. Many object-centric world models encode geometry implicitly in learned slots or estimate…",
+      "id": "774c20e4886f",
+      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+      "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1545,25 +1412,137 @@
       "topic_tags": [
         "Coding"
       ],
-      "read_url": "https://huggingface.co/papers/2612.07627",
+      "read_url": "https://huggingface.co/papers/2609.38492",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.07627",
-      "why_it_matters": "MaskWM 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 MaskWM 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2609.38492",
+      "why_it_matters": "Machine-Checked Computational… 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 Machine-Checked Computational… 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
       "scores": {
         "knowledge_value": 3,
-        "marketing_value": 3,
+        "marketing_value": 5,
         "forkability": 3,
-        "engageability": 5,
+        "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-10T10:59:30.549960+00:00"
+      "scraped_at": "2026-12-11T11:53:03.107589+00:00"
+    },
+    {
+      "id": "60cd1fae4709",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover,…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Infra"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.16851",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.16851",
+      "why_it_matters": "Planopolis 是可以直接用的工具，能立刻提升你的工作效率",
+      "content_angle": "实测 Planopolis 做一个具体任务，发帖「这个 AI 工具能帮你省多少时间」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:03.108233+00:00"
+    },
+    {
+      "id": "d408fe7c9082",
+      "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+      "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Infra"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.13730",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.13730",
+      "why_it_matters": "KTransformers-FineTune 降低了定制模型的门槛，小团队也能训练专属 AI",
+      "content_angle": "在本地跑一下 KTransformers-FineTune，截图发帖「用自己电脑跑 AI 是什么体验」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:03.108451+00:00"
+    },
+    {
+      "id": "32fe5078a749",
+      "title": "cloudflare/security-audit-skill",
+      "summary": "[JavaScript] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · 453 stars today",
+      "source": "github",
+      "tags": [
+        "repo",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/cloudflare/security-audit-skill",
+      "try_url": "",
+      "fork_url": "https://github.com/cloudflare/security-audit-skill",
+      "engage_url": "https://github.com/cloudflare/security-audit-skill/discussions",
+      "why_it_matters": "security-audit-skill 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 security-audit-skill 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:04.502509+00:00"
+    },
+    {
+      "id": "f3ed653f7dcd",
+      "title": "KKKKhazix/khazix-skills",
+      "summary": "[Python] 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents · 175 stars today",
+      "source": "github",
+      "tags": [
+        "repo",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/KKKKhazix/khazix-skills",
+      "try_url": "",
+      "fork_url": "https://github.com/KKKKhazix/khazix-skills",
+      "engage_url": "https://github.com/KKKKhazix/khazix-skills/discussions",
+      "why_it_matters": "khazix-skills 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 khazix-skills 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:04.503222+00:00"
     },
     {
       "id": "83458cfb6df8",
       "title": "hindsightai/hindsight",
-      "summary": "[Python] Hindsight: Agent Memory That Learns · 1,573 stars today",
+      "summary": "[Python] Hindsight: Agent Memory That Learns · 1,288 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1585,38 +1564,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-10T10:59:30.826776+00:00"
-    },
-    {
-      "id": "94e72b07caf8",
-      "title": "XiaomingX/ai-money-maker-handbook",
-      "summary": "[CSS] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version… · 232 stars today",
-      "source": "github",
-      "tags": [
-        "repo"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "try_url": "",
-      "fork_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "engage_url": "https://github.com/XiaomingX/ai-money-maker-handbook/discussions",
-      "why_it_matters": "ai-money-maker-handbook 提升了 AI 获取和使用外部知识的能力，准确率更高了",
-      "content_angle": "用 ai-money-maker-handbook 搭一个简单知识库 demo，发帖「10 分钟搭建 AI 知识助手」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-10T10:59:30.826990+00:00"
+      "scraped_at": "2026-12-11T11:53:04.503441+00:00"
     },
     {
       "id": "2099a8880bc7",
       "title": "MiniMax-AI/minimax-code",
-      "summary": "[TypeScript] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints · 200 stars today",
+      "summary": "[TypeScript] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints · 413 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1637,41 +1590,93 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-10T10:59:30.827728+00:00"
+      "scraped_at": "2026-12-11T11:53:04.503867+00:00"
     },
     {
-      "id": "e1fc7baa7aaa",
-      "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
-      "summary": "KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every…",
-      "source": "hf_papers",
+      "id": "ada8167839ac",
+      "title": "MervinPraison/PraisonAI",
+      "summary": "[Python] Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. · 24 stars today",
+      "source": "github",
       "tags": [
-        "model"
+        "repo",
+        "tool"
       ],
-      "geo_tags": [
-        "US",
-        "Europe"
-      ],
+      "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2612.14415",
+      "read_url": "https://github.com/MervinPraison/PraisonAI",
       "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.14415",
-      "why_it_matters": "ProofKV 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 ProofKV，发帖「一句话看懂今天的 AI 论文」",
+      "fork_url": "https://github.com/MervinPraison/PraisonAI",
+      "engage_url": "https://github.com/MervinPraison/PraisonAI/discussions",
+      "why_it_matters": "PraisonAI 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 PraisonAI 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
-        "marketing_value": 3,
+        "marketing_value": 5,
         "forkability": 3,
         "engageability": 3,
-        "total": 12
+        "total": 14
       },
-      "scraped_at": "2026-12-10T10:59:30.549556+00:00"
+      "scraped_at": "2026-12-11T11:53:04.504088+00:00"
     },
     {
-      "id": "3a455adbcb68",
-      "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
-      "summary": "KV-cache compression keeps the prompt tokens a scorer finds most recent or most salient and evicts the rest. But a prompt is not a flat list of tokens: system and developer instructions must override…",
+      "id": "10adcd0003d1",
+      "title": "DietrichGebert/ponytail",
+      "summary": "[JavaScript] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. · 645 stars today",
+      "source": "github",
+      "tags": [
+        "repo",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/DietrichGebert/ponytail",
+      "try_url": "",
+      "fork_url": "https://github.com/DietrichGebert/ponytail",
+      "engage_url": "https://github.com/DietrichGebert/ponytail/discussions",
+      "why_it_matters": "ponytail 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 ponytail 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:04.504335+00:00"
+    },
+    {
+      "id": "fbb60bc4341e",
+      "title": "weave-os/router",
+      "summary": "[Go] Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change. · 65 stars today",
+      "source": "github",
+      "tags": [
+        "repo",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/weave-os/router",
+      "try_url": "",
+      "fork_url": "https://github.com/weave-os/router",
+      "engage_url": "https://github.com/weave-os/router/discussions",
+      "why_it_matters": "router 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 router 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-11T11:53:04.504546+00:00"
+    },
+    {
+      "id": "809cefef12a3",
+      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+      "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1681,12 +1686,12 @@
       ],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2612.14376",
+      "read_url": "https://huggingface.co/papers/2612.13194",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.14376",
-      "why_it_matters": "AuthorityKV 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 AuthorityKV，发帖「一句话看懂今天的 AI 论文」",
+      "engage_url": "https://huggingface.co/papers/2612.13194",
+      "why_it_matters": "TokenBrush 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "用通俗语言解读 TokenBrush，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 3,
@@ -1694,12 +1699,12 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-10T10:59:30.549660+00:00"
+      "scraped_at": "2026-12-11T11:53:03.107091+00:00"
     },
     {
-      "id": "a63255b36763",
-      "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
-      "summary": "Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back…",
+      "id": "063d44b9a954",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1709,15 +1714,15 @@
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Coding",
-        "Benchmark"
+        "Robotics",
+        "Infra"
       ],
-      "read_url": "https://huggingface.co/papers/2612.08720",
+      "read_url": "https://huggingface.co/papers/2612.17132",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.08720",
-      "why_it_matters": "Reading and Writing 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 Reading and Writing 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "engage_url": "https://huggingface.co/papers/2612.17132",
+      "why_it_matters": "Real-Time VLAs with World… 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
+      "content_angle": "用通俗语言解读 Real-Time VLAs with World…，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 3,
@@ -1725,25 +1730,27 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-10T10:59:30.550084+00:00"
+      "scraped_at": "2026-12-11T11:53:03.107704+00:00"
     },
     {
-      "id": "f8f30e70b704",
-      "title": "zed-industries/gpui",
-      "summary": "[Rust] A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 · 918 stars today",
-      "source": "github",
+      "id": "79cd0b94a54f",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual…",
+      "source": "hf_papers",
       "tags": [
-        "repo"
+        "model"
       ],
-      "geo_tags": [],
+      "geo_tags": [
+        "US"
+      ],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://github.com/zed-industries/gpui",
+      "read_url": "https://huggingface.co/papers/2612.17246",
       "try_url": "",
-      "fork_url": "https://github.com/zed-industries/gpui",
-      "engage_url": "https://github.com/zed-industries/gpui/discussions",
-      "why_it_matters": "gpui 是开源的，意味着任何人都可以免费使用、修改和部署",
-      "content_angle": "写一篇 gpui 的安装和上手教程，发帖「这个开源项目值得试」",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.17246",
+      "why_it_matters": "Understanding and Harnessing… 证明小模型也能跑出好效果，本地部署成本大幅降低",
+      "content_angle": "用通俗语言解读 Understanding and Harnessing…，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 3,
@@ -1751,12 +1758,12 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-10T10:59:30.827262+00:00"
+      "scraped_at": "2026-12-11T11:53:03.108617+00:00"
     },
     {
       "id": "6a43436966b4",
       "title": "koala73/worldmonitor",
-      "summary": "[TypeScript] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. · 104 stars today",
+      "summary": "[TypeScript] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. · 673 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1777,7 +1784,33 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-10T10:59:30.827495+00:00"
+      "scraped_at": "2026-12-11T11:53:04.502973+00:00"
+    },
+    {
+      "id": "42c28c852ddc",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "summary": "[Lua] 12 stars today",
+      "source": "github",
+      "tags": [
+        "repo"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "try_url": "",
+      "fork_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "engage_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/discussions",
+      "why_it_matters": "PathOfBuilding-PoE2 正在 GitHub 上快速增长，说明开发者有真实需求",
+      "content_angle": "写一篇 PathOfBuilding-PoE2 的安装和上手教程，发帖「这个开源项目值得试」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 12
+      },
+      "scraped_at": "2026-12-11T11:53:04.504768+00:00"
     }
   ]
 }

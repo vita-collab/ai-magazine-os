@@ -1,10 +1,10 @@
 {
   "meta": {
-    "updated_at": "2026-12-18T01:54:08.960050+00:00",
-    "total_items": 26,
+    "updated_at": "2026-12-19T01:50:11.083511+00:00",
+    "total_items": 27,
     "sources_scraped": [
-      "github",
-      "hf_papers"
+      "hf_papers",
+      "github"
     ],
     "version": "1.0"
   },
@@ -24,14 +24,14 @@
     {
       "label": "hype",
       "labelText": "Hype 预警",
-      "title": "AI 产品同质化严重",
-      "text": "大量包装类 AI 产品涌现，核心差异化不足"
+      "title": "AGI 叙事再次升温",
+      "text": "AGI 时间线预测频繁出现，但具体评估标准仍然模糊"
     },
     {
-      "label": "real",
-      "labelText": "真方向",
-      "title": "多模态成为标配",
-      "text": "文本、图像、音频、视频的统一处理能力越来越普遍"
+      "label": "watch",
+      "labelText": "值得关注",
+      "title": "Benchmark 刷新频率加快",
+      "text": "模型性能天花板持续提升，但实际应用差距仍待验证"
     },
     {
       "label": "watch",
@@ -48,40 +48,9 @@
   ],
   "cover": [
     {
-      "id": "d3c5713eb60d",
-      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-      "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Image",
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25388",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25388",
-      "why_it_matters": "Magnitude-preserving… 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 Magnitude-preserving… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-      "scores": {
-        "knowledge_value": 7,
-        "marketing_value": 9,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 22
-      },
-      "scraped_at": "2026-12-18T01:54:06.516595+00:00"
-    },
-    {
-      "id": "c996a770472e",
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each…",
+      "id": "f9d1617da89a",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -91,14 +60,107 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Search"
+        "Search",
+        "Infra",
+        "Policy"
       ],
-      "read_url": "https://huggingface.co/papers/2612.24873",
+      "read_url": "https://huggingface.co/papers/2612.28290",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.24873",
-      "why_it_matters": "Memory Enables Continual… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Memory Enables Continual… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.28290",
+      "why_it_matters": "Training at the Capability… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Training at the Capability… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 20
+      },
+      "scraped_at": "2026-12-19T01:50:09.658487+00:00"
+    },
+    {
+      "id": "fbf4e402d2f9",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Video",
+        "Image"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.22924",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.22924",
+      "why_it_matters": "Surround 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "拿 Surround 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 18
+      },
+      "scraped_at": "2026-12-19T01:50:09.658316+00:00"
+    },
+    {
+      "id": "0b8736c38f24",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Benchmark",
+        "Infra",
+        "Policy"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.29367",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.29367",
+      "why_it_matters": "DangerWorld for Safer Policy 降低了定制模型的门槛，小团队也能训练专属 AI",
+      "content_angle": "写 DangerWorld for Safer Policy 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+      "scores": {
+        "knowledge_value": 7,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 18
+      },
+      "scraped_at": "2026-12-19T01:50:09.658720+00:00"
+    },
+    {
+      "id": "55766a27e638",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.28817",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.28817",
+      "why_it_matters": "ARC-AGI-3D 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 ARC-AGI-3D 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -106,58 +168,28 @@
         "engageability": 5,
         "total": 18
       },
-      "scraped_at": "2026-12-18T01:54:06.516681+00:00"
+      "scraped_at": "2026-12-19T01:50:09.659139+00:00"
     },
     {
-      "id": "f610b3226111",
-      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-      "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and…",
+      "id": "4fdf241c1f13",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to…",
       "source": "hf_papers",
       "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Image",
-        "Robotics"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25719",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25719",
-      "why_it_matters": "SCOUT 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "在本地跑一下 SCOUT，截图发帖「用自己电脑跑 AI 是什么体验」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 5,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.516162+00:00"
-    },
-    {
-      "id": "08957e9faef9",
-      "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
-      "summary": "Directable video generation requires models to natively incorporate independently supplied, unaligned appearance references for each foreground subject and the background while supporting precise…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
+        "model",
+        "tool"
       ],
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [
-        "Video"
+        "Agent"
       ],
-      "read_url": "https://huggingface.co/papers/2612.06925",
+      "read_url": "https://huggingface.co/papers/2612.25628",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.06925",
-      "why_it_matters": "OmniStage 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "拿 OmniStage 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "engage_url": "https://huggingface.co/papers/2612.25628",
+      "why_it_matters": "FEAL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 FEAL 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 7,
@@ -165,31 +197,27 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:06.516270+00:00"
+      "scraped_at": "2026-12-19T01:50:09.658655+00:00"
     },
     {
-      "id": "a952d9107226",
-      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-      "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes…",
+      "id": "faf4876af75d",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting…",
       "source": "hf_papers",
       "tags": [
-        "model",
-        "tool"
+        "model"
       ],
-      "geo_tags": [
-        "US"
-      ],
+      "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [
-        "Agent",
-        "Benchmark"
+        "Search"
       ],
-      "read_url": "https://huggingface.co/papers/2612.21142",
+      "read_url": "https://huggingface.co/papers/2612.28528",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.21142",
-      "why_it_matters": "Evaluating AI Agents on… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Evaluating AI Agents on… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.28528",
+      "why_it_matters": "A^2-JEPA 提升了 AI 获取和使用外部知识的能力，准确率更高了",
+      "content_angle": "写 A^2-JEPA 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -197,77 +225,12 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:06.516529+00:00"
+      "scraped_at": "2026-12-19T01:50:09.658814+00:00"
     },
     {
-      "id": "ea8c58460140",
-      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-      "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.15943",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.15943",
-      "why_it_matters": "Look Ahead, Speak Once 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Look Ahead, Speak Once 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.516743+00:00"
-    },
-    {
-      "id": "69813dd00aa0",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [
-        "Google"
-      ],
-      "topic_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25636",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25636",
-      "why_it_matters": "Apriel Agent Preview 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Apriel Agent Preview 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.516809+00:00"
-    },
-    {
-      "id": "792a24f1cbcc",
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called…",
+      "id": "3dd9a05fbee9",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -277,14 +240,44 @@
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Infra"
+        "Benchmark"
       ],
-      "read_url": "https://huggingface.co/papers/2612.26372",
+      "read_url": "https://huggingface.co/papers/2612.28106",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.26372",
-      "why_it_matters": "Online Context Distillation 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 Online Context Distillation 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+      "engage_url": "https://huggingface.co/papers/2612.28106",
+      "why_it_matters": "DECIDE Benchmark 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 DECIDE Benchmark，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 7,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-12-19T01:50:09.658901+00:00"
+    },
+    {
+      "id": "c9a6e12612b8",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.28814",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.28814",
+      "why_it_matters": "FaithProfile-Bench 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 FaithProfile-Bench，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -292,46 +285,15 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:06.516933+00:00"
+      "scraped_at": "2026-12-19T01:50:09.659051+00:00"
     }
   ],
   "sections": {
     "models": [
       {
-        "id": "d3c5713eb60d",
-        "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-        "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Image",
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.25388",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.25388",
-        "why_it_matters": "Magnitude-preserving… 降低了定制模型的门槛，小团队也能训练专属 AI",
-        "content_angle": "写 Magnitude-preserving… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-        "scores": {
-          "knowledge_value": 7,
-          "marketing_value": 9,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 22
-        },
-        "scraped_at": "2026-12-18T01:54:06.516595+00:00"
-      },
-      {
-        "id": "c996a770472e",
-        "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-        "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each…",
+        "id": "f9d1617da89a",
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -341,14 +303,107 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Search"
+          "Search",
+          "Infra",
+          "Policy"
         ],
-        "read_url": "https://huggingface.co/papers/2612.24873",
+        "read_url": "https://huggingface.co/papers/2612.28290",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.24873",
-        "why_it_matters": "Memory Enables Continual… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Memory Enables Continual… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.28290",
+        "why_it_matters": "Training at the Capability… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Training at the Capability… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 5,
+          "total": 20
+        },
+        "scraped_at": "2026-12-19T01:50:09.658487+00:00"
+      },
+      {
+        "id": "fbf4e402d2f9",
+        "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+        "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction…",
+        "source": "hf_papers",
+        "tags": [
+          "model"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
+          "Video",
+          "Image"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.22924",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.22924",
+        "why_it_matters": "Surround 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+        "content_angle": "拿 Surround 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 5,
+          "total": 18
+        },
+        "scraped_at": "2026-12-19T01:50:09.658316+00:00"
+      },
+      {
+        "id": "0b8736c38f24",
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are…",
+        "source": "hf_papers",
+        "tags": [
+          "model"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Benchmark",
+          "Infra",
+          "Policy"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.29367",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.29367",
+        "why_it_matters": "DangerWorld for Safer Policy 降低了定制模型的门槛，小团队也能训练专属 AI",
+        "content_angle": "写 DangerWorld for Safer Policy 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+        "scores": {
+          "knowledge_value": 7,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 18
+        },
+        "scraped_at": "2026-12-19T01:50:09.658720+00:00"
+      },
+      {
+        "id": "55766a27e638",
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Benchmark"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.28817",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.28817",
+        "why_it_matters": "ARC-AGI-3D 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 ARC-AGI-3D 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 5,
@@ -356,58 +411,28 @@
           "engageability": 5,
           "total": 18
         },
-        "scraped_at": "2026-12-18T01:54:06.516681+00:00"
+        "scraped_at": "2026-12-19T01:50:09.659139+00:00"
       },
       {
-        "id": "f610b3226111",
-        "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-        "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and…",
+        "id": "4fdf241c1f13",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to…",
         "source": "hf_papers",
         "tags": [
-          "model"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Image",
-          "Robotics"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.25719",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.25719",
-        "why_it_matters": "SCOUT 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-        "content_angle": "在本地跑一下 SCOUT，截图发帖「用自己电脑跑 AI 是什么体验」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 5,
-          "total": 16
-        },
-        "scraped_at": "2026-12-18T01:54:06.516162+00:00"
-      },
-      {
-        "id": "08957e9faef9",
-        "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
-        "summary": "Directable video generation requires models to natively incorporate independently supplied, unaligned appearance references for each foreground subject and the background while supporting precise…",
-        "source": "hf_papers",
-        "tags": [
-          "model"
+          "model",
+          "tool"
         ],
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
-          "Video"
+          "Agent"
         ],
-        "read_url": "https://huggingface.co/papers/2612.06925",
+        "read_url": "https://huggingface.co/papers/2612.25628",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.06925",
-        "why_it_matters": "OmniStage 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-        "content_angle": "拿 OmniStage 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+        "engage_url": "https://huggingface.co/papers/2612.25628",
+        "why_it_matters": "FEAL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 FEAL 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 7,
@@ -415,31 +440,27 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-18T01:54:06.516270+00:00"
+        "scraped_at": "2026-12-19T01:50:09.658655+00:00"
       },
       {
-        "id": "a952d9107226",
-        "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-        "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes…",
+        "id": "faf4876af75d",
+        "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+        "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting…",
         "source": "hf_papers",
         "tags": [
-          "model",
-          "tool"
+          "model"
         ],
-        "geo_tags": [
-          "US"
-        ],
+        "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
-          "Agent",
-          "Benchmark"
+          "Search"
         ],
-        "read_url": "https://huggingface.co/papers/2612.21142",
+        "read_url": "https://huggingface.co/papers/2612.28528",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.21142",
-        "why_it_matters": "Evaluating AI Agents on… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Evaluating AI Agents on… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.28528",
+        "why_it_matters": "A^2-JEPA 提升了 AI 获取和使用外部知识的能力，准确率更高了",
+        "content_angle": "写 A^2-JEPA 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 5,
@@ -447,77 +468,12 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-18T01:54:06.516529+00:00"
+        "scraped_at": "2026-12-19T01:50:09.658814+00:00"
       },
       {
-        "id": "ea8c58460140",
-        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-        "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.15943",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.15943",
-        "why_it_matters": "Look Ahead, Speak Once 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Look Ahead, Speak Once 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 5,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-12-18T01:54:06.516743+00:00"
-      },
-      {
-        "id": "69813dd00aa0",
-        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-        "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [
-          "Google"
-        ],
-        "topic_tags": [
-          "Agent",
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.25636",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.25636",
-        "why_it_matters": "Apriel Agent Preview 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Apriel Agent Preview 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 5,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-12-18T01:54:06.516809+00:00"
-      },
-      {
-        "id": "792a24f1cbcc",
-        "title": "Online Context Distillation: Learning from a Single Forward Pass",
-        "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called…",
+        "id": "3dd9a05fbee9",
+        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+        "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in…",
         "source": "hf_papers",
         "tags": [
           "model"
@@ -527,14 +483,44 @@
         ],
         "entity_tags": [],
         "topic_tags": [
-          "Infra"
+          "Benchmark"
         ],
-        "read_url": "https://huggingface.co/papers/2612.26372",
+        "read_url": "https://huggingface.co/papers/2612.28106",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.26372",
-        "why_it_matters": "Online Context Distillation 降低了定制模型的门槛，小团队也能训练专属 AI",
-        "content_angle": "写 Online Context Distillation 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+        "engage_url": "https://huggingface.co/papers/2612.28106",
+        "why_it_matters": "DECIDE Benchmark 提供了新的评估标准，帮助判断哪些模型真正好用",
+        "content_angle": "用通俗语言解读 DECIDE Benchmark，发帖「一句话看懂今天的 AI 论文」",
+        "scores": {
+          "knowledge_value": 7,
+          "marketing_value": 3,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 16
+        },
+        "scraped_at": "2026-12-19T01:50:09.658901+00:00"
+      },
+      {
+        "id": "c9a6e12612b8",
+        "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+        "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying…",
+        "source": "hf_papers",
+        "tags": [
+          "model"
+        ],
+        "geo_tags": [
+          "US"
+        ],
+        "entity_tags": [],
+        "topic_tags": [
+          "Benchmark"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.28814",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.28814",
+        "why_it_matters": "FaithProfile-Bench 提供了新的评估标准，帮助判断哪些模型真正好用",
+        "content_angle": "用通俗语言解读 FaithProfile-Bench，发帖「一句话看懂今天的 AI 论文」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 5,
@@ -542,15 +528,15 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-18T01:54:06.516933+00:00"
+        "scraped_at": "2026-12-19T01:50:09.659051+00:00"
       }
     ],
     "products": [],
     "opensource": [
       {
-        "id": "69b705cd87f1",
-        "title": "Zaneris/passenger",
-        "summary": "[C#] A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and… · 386 stars today",
+        "id": "0183592d3b45",
+        "title": "Leonxlnx/cinetic",
+        "summary": "[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. · 677 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -559,12 +545,12 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [],
-        "read_url": "https://github.com/Zaneris/passenger",
+        "read_url": "https://github.com/Leonxlnx/cinetic",
         "try_url": "",
-        "fork_url": "https://github.com/Zaneris/passenger",
-        "engage_url": "https://github.com/Zaneris/passenger/discussions",
-        "why_it_matters": "passenger 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "写一篇 passenger 的安装和上手教程，发帖「这个开源项目值得试」",
+        "fork_url": "https://github.com/Leonxlnx/cinetic",
+        "engage_url": "https://github.com/Leonxlnx/cinetic/discussions",
+        "why_it_matters": "cinetic 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 cinetic 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 7,
@@ -572,12 +558,12 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-18T01:54:08.092196+00:00"
+        "scraped_at": "2026-12-19T01:50:10.281736+00:00"
       },
       {
         "id": "90eb2a5bd08d",
         "title": "mattpocock/skills",
-        "summary": "[Shell] Skills for Real Engineers. Straight from my .agents directory. · 1,347 stars today",
+        "summary": "[Shell] Skills for Real Engineers. Straight from my .agents directory. · 1,243 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -599,39 +585,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-12-18T01:54:08.090374+00:00"
-      },
-      {
-        "id": "c7773364c983",
-        "title": "shanraisshan/claude-code-best-practice",
-        "summary": "[HTML] from vibe coding to agentic engineering - practice makes claude perfect · 1,265 stars today",
-        "source": "github",
-        "tags": [
-          "repo",
-          "tool"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "try_url": "",
-        "fork_url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "engage_url": "https://github.com/shanraisshan/claude-code-best-practice/discussions",
-        "why_it_matters": "claude-code-best-practice 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 claude-code-best-practice 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 14
-        },
-        "scraped_at": "2026-12-18T01:54:08.090628+00:00"
+        "scraped_at": "2026-12-19T01:50:10.281283+00:00"
       },
       {
         "id": "47df6af5c0e0",
         "title": "google-gemini/gemini-skills",
-        "summary": "[Python] Skills for the Gemini API, SDK and model/agent interactions · 265 stars today",
+        "summary": "[Python] Skills for the Gemini API, SDK and model/agent interactions · 718 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -653,38 +612,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-12-18T01:54:08.090867+00:00"
+        "scraped_at": "2026-12-19T01:50:10.282825+00:00"
       },
       {
-        "id": "8110cfa7423e",
-        "title": "aquasecurity/trivy",
-        "summary": "[Go] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more · 369 stars today",
-        "source": "github",
-        "tags": [
-          "repo"
-        ],
-        "geo_tags": [],
-        "entity_tags": [],
-        "topic_tags": [],
-        "read_url": "https://github.com/aquasecurity/trivy",
-        "try_url": "",
-        "fork_url": "https://github.com/aquasecurity/trivy",
-        "engage_url": "https://github.com/aquasecurity/trivy/discussions",
-        "why_it_matters": "trivy 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "用 trivy 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 3,
-          "forkability": 5,
-          "engageability": 3,
-          "total": 14
-        },
-        "scraped_at": "2026-12-18T01:54:08.091958+00:00"
-      },
-      {
-        "id": "942e7d1866e1",
-        "title": "BitterSecurity/Decepticon",
-        "summary": "[Python] Autonomous Hacking Agent for Red Team · 1,419 stars today",
+        "id": "c7773364c983",
+        "title": "shanraisshan/claude-code-best-practice",
+        "summary": "[HTML] from vibe coding to agentic engineering - practice makes claude perfect · 1,184 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -693,12 +626,12 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [],
-        "read_url": "https://github.com/BitterSecurity/Decepticon",
+        "read_url": "https://github.com/shanraisshan/claude-code-best-practice",
         "try_url": "",
-        "fork_url": "https://github.com/BitterSecurity/Decepticon",
-        "engage_url": "https://github.com/BitterSecurity/Decepticon/discussions",
-        "why_it_matters": "Decepticon 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Decepticon 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "fork_url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "engage_url": "https://github.com/shanraisshan/claude-code-best-practice/discussions",
+        "why_it_matters": "claude-code-best-practice 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 claude-code-best-practice 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 5,
@@ -706,12 +639,12 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-12-18T01:54:08.092465+00:00"
+        "scraped_at": "2026-12-19T01:50:10.283375+00:00"
       },
       {
         "id": "88767f3d91d6",
         "title": "obra/superpowers",
-        "summary": "[Shell] An agentic skills framework & software development methodology that works. · 571 stars today",
+        "summary": "[Shell] An agentic skills framework & software development methodology that works. · 712 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -733,12 +666,64 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-12-18T01:54:08.092734+00:00"
+        "scraped_at": "2026-12-19T01:50:10.283676+00:00"
+      },
+      {
+        "id": "e611fd21764d",
+        "title": "fastrepl/anarlog",
+        "summary": "[Rust] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. · 24 stars today",
+        "source": "github",
+        "tags": [
+          "repo"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/fastrepl/anarlog",
+        "try_url": "",
+        "fork_url": "https://github.com/fastrepl/anarlog",
+        "engage_url": "https://github.com/fastrepl/anarlog/discussions",
+        "why_it_matters": "anarlog 是开源的，意味着任何人都可以免费使用、修改和部署",
+        "content_angle": "在本地跑一下 anarlog，截图发帖「用自己电脑跑 AI 是什么体验」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 14
+        },
+        "scraped_at": "2026-12-19T01:50:10.284243+00:00"
+      },
+      {
+        "id": "8110cfa7423e",
+        "title": "aquasecurity/trivy",
+        "summary": "[Go] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more · 323 stars today",
+        "source": "github",
+        "tags": [
+          "repo"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/aquasecurity/trivy",
+        "try_url": "",
+        "fork_url": "https://github.com/aquasecurity/trivy",
+        "engage_url": "https://github.com/aquasecurity/trivy/discussions",
+        "why_it_matters": "trivy 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 trivy 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 3,
+          "forkability": 5,
+          "engageability": 3,
+          "total": 14
+        },
+        "scraped_at": "2026-12-19T01:50:10.284498+00:00"
       },
       {
         "id": "ded703883ed8",
         "title": "openai/plugins",
-        "summary": "[JavaScript] OpenAI Plugins · 1,248 stars today",
+        "summary": "[JavaScript] OpenAI Plugins · 1,136 stars today",
         "source": "github",
         "tags": [
           "repo"
@@ -759,14 +744,14 @@
           "engageability": 3,
           "total": 12
         },
-        "scraped_at": "2026-12-18T01:54:08.089996+00:00"
+        "scraped_at": "2026-12-19T01:50:10.282156+00:00"
       }
     ],
     "tools": [
       {
-        "id": "c996a770472e",
-        "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-        "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each…",
+        "id": "f9d1617da89a",
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence…",
         "source": "hf_papers",
         "tags": [
           "model",
@@ -776,14 +761,46 @@
         "entity_tags": [],
         "topic_tags": [
           "Agent",
-          "Search"
+          "Search",
+          "Infra",
+          "Policy"
         ],
-        "read_url": "https://huggingface.co/papers/2612.24873",
+        "read_url": "https://huggingface.co/papers/2612.28290",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.24873",
-        "why_it_matters": "Memory Enables Continual… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Memory Enables Continual… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.28290",
+        "why_it_matters": "Training at the Capability… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 Training at the Capability… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 5,
+          "marketing_value": 7,
+          "forkability": 3,
+          "engageability": 5,
+          "total": 20
+        },
+        "scraped_at": "2026-12-19T01:50:09.658487+00:00"
+      },
+      {
+        "id": "55766a27e638",
+        "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+        "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks…",
+        "source": "hf_papers",
+        "tags": [
+          "model",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [
+          "Agent",
+          "Benchmark"
+        ],
+        "read_url": "https://huggingface.co/papers/2612.28817",
+        "try_url": "",
+        "fork_url": "",
+        "engage_url": "https://huggingface.co/papers/2612.28817",
+        "why_it_matters": "ARC-AGI-3D 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 ARC-AGI-3D 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 5,
           "marketing_value": 5,
@@ -791,141 +808,41 @@
           "engageability": 5,
           "total": 18
         },
-        "scraped_at": "2026-12-18T01:54:06.516681+00:00"
+        "scraped_at": "2026-12-19T01:50:09.659139+00:00"
       },
       {
-        "id": "a952d9107226",
-        "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-        "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes…",
+        "id": "4fdf241c1f13",
+        "title": "FEAL: The First Exam for Agentic Laboratories",
+        "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to…",
         "source": "hf_papers",
         "tags": [
           "model",
           "tool"
         ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent",
-          "Benchmark"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.21142",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.21142",
-        "why_it_matters": "Evaluating AI Agents on… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Evaluating AI Agents on… 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 5,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-12-18T01:54:06.516529+00:00"
-      },
-      {
-        "id": "ea8c58460140",
-        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-        "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
+        "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [
           "Agent"
         ],
-        "read_url": "https://huggingface.co/papers/2612.15943",
+        "read_url": "https://huggingface.co/papers/2612.25628",
         "try_url": "",
         "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.15943",
-        "why_it_matters": "Look Ahead, Speak Once 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Look Ahead, Speak Once 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 5,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-12-18T01:54:06.516743+00:00"
-      },
-      {
-        "id": "69813dd00aa0",
-        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-        "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [
-          "Google"
-        ],
-        "topic_tags": [
-          "Agent",
-          "Infra"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.25636",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.25636",
-        "why_it_matters": "Apriel Agent Preview 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 Apriel Agent Preview 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 5,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 16
-        },
-        "scraped_at": "2026-12-18T01:54:06.516809+00:00"
-      },
-      {
-        "id": "69f9caf78900",
-        "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-        "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search,…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent",
-          "Search"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.26861",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.26861",
-        "why_it_matters": "WebSearchActions 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 WebSearchActions 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "engage_url": "https://huggingface.co/papers/2612.25628",
+        "why_it_matters": "FEAL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 FEAL 自动完成任务的过程，发帖「AI 自动化实操演示」",
         "scores": {
           "knowledge_value": 3,
-          "marketing_value": 5,
+          "marketing_value": 7,
           "forkability": 3,
-          "engageability": 5,
+          "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-18T01:54:06.517008+00:00"
+        "scraped_at": "2026-12-19T01:50:09.658655+00:00"
       },
       {
-        "id": "69b705cd87f1",
-        "title": "Zaneris/passenger",
-        "summary": "[C#] A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and… · 386 stars today",
+        "id": "0183592d3b45",
+        "title": "Leonxlnx/cinetic",
+        "summary": "[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. · 677 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -934,12 +851,12 @@
         "geo_tags": [],
         "entity_tags": [],
         "topic_tags": [],
-        "read_url": "https://github.com/Zaneris/passenger",
+        "read_url": "https://github.com/Leonxlnx/cinetic",
         "try_url": "",
-        "fork_url": "https://github.com/Zaneris/passenger",
-        "engage_url": "https://github.com/Zaneris/passenger/discussions",
-        "why_it_matters": "passenger 正在改变写代码的方式——速度和质量都在跃升",
-        "content_angle": "写一篇 passenger 的安装和上手教程，发帖「这个开源项目值得试」",
+        "fork_url": "https://github.com/Leonxlnx/cinetic",
+        "engage_url": "https://github.com/Leonxlnx/cinetic/discussions",
+        "why_it_matters": "cinetic 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 cinetic 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
         "scores": {
           "knowledge_value": 3,
           "marketing_value": 7,
@@ -947,43 +864,12 @@
           "engageability": 3,
           "total": 16
         },
-        "scraped_at": "2026-12-18T01:54:08.092196+00:00"
-      },
-      {
-        "id": "b5c8438173ea",
-        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-        "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In…",
-        "source": "hf_papers",
-        "tags": [
-          "model",
-          "tool"
-        ],
-        "geo_tags": [
-          "US"
-        ],
-        "entity_tags": [],
-        "topic_tags": [
-          "Agent"
-        ],
-        "read_url": "https://huggingface.co/papers/2612.25282",
-        "try_url": "",
-        "fork_url": "",
-        "engage_url": "https://huggingface.co/papers/2612.25282",
-        "why_it_matters": "RoVeRSI 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-        "content_angle": "录制 RoVeRSI 自动完成任务的过程，发帖「AI 自动化实操演示」",
-        "scores": {
-          "knowledge_value": 3,
-          "marketing_value": 5,
-          "forkability": 3,
-          "engageability": 3,
-          "total": 14
-        },
-        "scraped_at": "2026-12-18T01:54:06.516461+00:00"
+        "scraped_at": "2026-12-19T01:50:10.281736+00:00"
       },
       {
         "id": "90eb2a5bd08d",
         "title": "mattpocock/skills",
-        "summary": "[Shell] Skills for Real Engineers. Straight from my .agents directory. · 1,347 stars today",
+        "summary": "[Shell] Skills for Real Engineers. Straight from my .agents directory. · 1,243 stars today",
         "source": "github",
         "tags": [
           "repo",
@@ -1005,7 +891,88 @@
           "engageability": 3,
           "total": 14
         },
-        "scraped_at": "2026-12-18T01:54:08.090374+00:00"
+        "scraped_at": "2026-12-19T01:50:10.281283+00:00"
+      },
+      {
+        "id": "47df6af5c0e0",
+        "title": "google-gemini/gemini-skills",
+        "summary": "[Python] Skills for the Gemini API, SDK and model/agent interactions · 718 stars today",
+        "source": "github",
+        "tags": [
+          "repo",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/google-gemini/gemini-skills",
+        "try_url": "",
+        "fork_url": "https://github.com/google-gemini/gemini-skills",
+        "engage_url": "https://github.com/google-gemini/gemini-skills/discussions",
+        "why_it_matters": "gemini-skills 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 gemini-skills 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 14
+        },
+        "scraped_at": "2026-12-19T01:50:10.282825+00:00"
+      },
+      {
+        "id": "c7773364c983",
+        "title": "shanraisshan/claude-code-best-practice",
+        "summary": "[HTML] from vibe coding to agentic engineering - practice makes claude perfect · 1,184 stars today",
+        "source": "github",
+        "tags": [
+          "repo",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "try_url": "",
+        "fork_url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "engage_url": "https://github.com/shanraisshan/claude-code-best-practice/discussions",
+        "why_it_matters": "claude-code-best-practice 正在改变写代码的方式——速度和质量都在跃升",
+        "content_angle": "用 claude-code-best-practice 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 14
+        },
+        "scraped_at": "2026-12-19T01:50:10.283375+00:00"
+      },
+      {
+        "id": "88767f3d91d6",
+        "title": "obra/superpowers",
+        "summary": "[Shell] An agentic skills framework & software development methodology that works. · 712 stars today",
+        "source": "github",
+        "tags": [
+          "repo",
+          "tool"
+        ],
+        "geo_tags": [],
+        "entity_tags": [],
+        "topic_tags": [],
+        "read_url": "https://github.com/obra/superpowers",
+        "try_url": "",
+        "fork_url": "https://github.com/obra/superpowers",
+        "engage_url": "https://github.com/obra/superpowers/discussions",
+        "why_it_matters": "superpowers 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+        "content_angle": "录制 superpowers 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "scores": {
+          "knowledge_value": 3,
+          "marketing_value": 5,
+          "forkability": 3,
+          "engageability": 3,
+          "total": 14
+        },
+        "scraped_at": "2026-12-19T01:50:10.283676+00:00"
       }
     ],
     "discussions": []
@@ -1024,69 +991,38 @@
       "title": "📝 可发内容 Top 5",
       "text": "营销价值最高的话题",
       "items": [
-        "「Magnitude-preserving Discrimin」—— 写 Magnitude-preserving… 的微调教程，发帖「手把手教你训练",
-        "「OmniStage: Directable Video Ge」—— 拿 OmniStage 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了",
-        "「Zaneris/passenger」—— 写一篇 passenger 的安装和上手教程，发帖「这个开源项目值得试」",
-        "「Memory Enables Continual Impro」—— 录制 Memory Enables Continual… 自动完成任务的过程，发",
-        "「SCOUT: Task-Driven Robotic Ult」—— 在本地跑一下 SCOUT，截图发帖「用自己电脑跑 AI 是什么体验」"
+        "「Training at the Capability Fro」—— 录制 Training at the Capability… 自动完成任务的过程",
+        "「Surround: Camera-Controllable 」—— 拿 Surround 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+        "「FEAL: The First Exam for Agent」—— 录制 FEAL 自动完成任务的过程，发帖「AI 自动化实操演示」",
+        "「Leonxlnx/cinetic」—— 用 cinetic 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+        "「DangerWorld for Safer Policy: 」—— 写 DangerWorld for Safer Policy 的微调教程，发帖「"
       ]
     },
     {
       "title": "📸 截图素材建议",
       "text": "可直接截图发社交媒体",
       "items": [
-        "Magnitude-preserving Disc 的界面/结果截图",
-        "OmniStage: Directable Vid 的界面/结果截图",
-        "Zaneris/passenger 的界面/结果截图",
-        "Memory Enables Continual  的界面/结果截图"
+        "Training at the Capabilit 的界面/结果截图",
+        "Surround: Camera-Controll 的界面/结果截图",
+        "FEAL: The First Exam for  的界面/结果截图",
+        "Leonxlnx/cinetic 的界面/结果截图"
       ]
     },
     {
       "title": "⚡ 本周行动建议",
       "text": "基于趋势推荐的 3 个行动",
       "items": [
-        "试用/Fork: Magnitude-preserving Disc",
-        "深度阅读: Magnitude-preserving Disc",
+        "试用/Fork: Training at the Capabilit",
+        "深度阅读: DangerWorld for Safer Pol",
         "在 Reddit 发一篇 AI 工具对比帖"
       ]
     }
   ],
   "all_items": [
     {
-      "id": "d3c5713eb60d",
-      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-      "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Image",
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25388",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25388",
-      "why_it_matters": "Magnitude-preserving… 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 Magnitude-preserving… 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-      "scores": {
-        "knowledge_value": 7,
-        "marketing_value": 9,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 22
-      },
-      "scraped_at": "2026-12-18T01:54:06.516595+00:00"
-    },
-    {
-      "id": "c996a770472e",
-      "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each…",
+      "id": "f9d1617da89a",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence…",
       "source": "hf_papers",
       "tags": [
         "model",
@@ -1096,14 +1032,107 @@
       "entity_tags": [],
       "topic_tags": [
         "Agent",
-        "Search"
+        "Search",
+        "Infra",
+        "Policy"
       ],
-      "read_url": "https://huggingface.co/papers/2612.24873",
+      "read_url": "https://huggingface.co/papers/2612.28290",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.24873",
-      "why_it_matters": "Memory Enables Continual… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Memory Enables Continual… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.28290",
+      "why_it_matters": "Training at the Capability… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 Training at the Capability… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 20
+      },
+      "scraped_at": "2026-12-19T01:50:09.658487+00:00"
+    },
+    {
+      "id": "fbf4e402d2f9",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Video",
+        "Image"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.22924",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.22924",
+      "why_it_matters": "Surround 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "拿 Surround 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 7,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 18
+      },
+      "scraped_at": "2026-12-19T01:50:09.658316+00:00"
+    },
+    {
+      "id": "0b8736c38f24",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Benchmark",
+        "Infra",
+        "Policy"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.29367",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.29367",
+      "why_it_matters": "DangerWorld for Safer Policy 降低了定制模型的门槛，小团队也能训练专属 AI",
+      "content_angle": "写 DangerWorld for Safer Policy 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+      "scores": {
+        "knowledge_value": 7,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 18
+      },
+      "scraped_at": "2026-12-19T01:50:09.658720+00:00"
+    },
+    {
+      "id": "55766a27e638",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks…",
+      "source": "hf_papers",
+      "tags": [
+        "model",
+        "tool"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.28817",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.28817",
+      "why_it_matters": "ARC-AGI-3D 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 ARC-AGI-3D 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -1111,58 +1140,28 @@
         "engageability": 5,
         "total": 18
       },
-      "scraped_at": "2026-12-18T01:54:06.516681+00:00"
+      "scraped_at": "2026-12-19T01:50:09.659139+00:00"
     },
     {
-      "id": "f610b3226111",
-      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-      "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and…",
+      "id": "4fdf241c1f13",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to…",
       "source": "hf_papers",
       "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Image",
-        "Robotics"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25719",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25719",
-      "why_it_matters": "SCOUT 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "在本地跑一下 SCOUT，截图发帖「用自己电脑跑 AI 是什么体验」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 5,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.516162+00:00"
-    },
-    {
-      "id": "08957e9faef9",
-      "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
-      "summary": "Directable video generation requires models to natively incorporate independently supplied, unaligned appearance references for each foreground subject and the background while supporting precise…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
+        "model",
+        "tool"
       ],
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [
-        "Video"
+        "Agent"
       ],
-      "read_url": "https://huggingface.co/papers/2612.06925",
+      "read_url": "https://huggingface.co/papers/2612.25628",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.06925",
-      "why_it_matters": "OmniStage 降低了视觉内容创作门槛，非设计师也能做出专业素材",
-      "content_angle": "拿 OmniStage 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "engage_url": "https://huggingface.co/papers/2612.25628",
+      "why_it_matters": "FEAL 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
+      "content_angle": "录制 FEAL 自动完成任务的过程，发帖「AI 自动化实操演示」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 7,
@@ -1170,31 +1169,27 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:06.516270+00:00"
+      "scraped_at": "2026-12-19T01:50:09.658655+00:00"
     },
     {
-      "id": "a952d9107226",
-      "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-      "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes…",
+      "id": "faf4876af75d",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting…",
       "source": "hf_papers",
       "tags": [
-        "model",
-        "tool"
+        "model"
       ],
-      "geo_tags": [
-        "US"
-      ],
+      "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [
-        "Agent",
-        "Benchmark"
+        "Search"
       ],
-      "read_url": "https://huggingface.co/papers/2612.21142",
+      "read_url": "https://huggingface.co/papers/2612.28528",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.21142",
-      "why_it_matters": "Evaluating AI Agents on… 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Evaluating AI Agents on… 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "engage_url": "https://huggingface.co/papers/2612.28528",
+      "why_it_matters": "A^2-JEPA 提升了 AI 获取和使用外部知识的能力，准确率更高了",
+      "content_angle": "写 A^2-JEPA 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -1202,77 +1197,12 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:06.516529+00:00"
+      "scraped_at": "2026-12-19T01:50:09.658814+00:00"
     },
     {
-      "id": "ea8c58460140",
-      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-      "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.15943",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.15943",
-      "why_it_matters": "Look Ahead, Speak Once 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Look Ahead, Speak Once 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.516743+00:00"
-    },
-    {
-      "id": "69813dd00aa0",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [
-        "Google"
-      ],
-      "topic_tags": [
-        "Agent",
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25636",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25636",
-      "why_it_matters": "Apriel Agent Preview 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Apriel Agent Preview 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.516809+00:00"
-    },
-    {
-      "id": "792a24f1cbcc",
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called…",
+      "id": "3dd9a05fbee9",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1282,14 +1212,44 @@
       ],
       "entity_tags": [],
       "topic_tags": [
-        "Infra"
+        "Benchmark"
       ],
-      "read_url": "https://huggingface.co/papers/2612.26372",
+      "read_url": "https://huggingface.co/papers/2612.28106",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.26372",
-      "why_it_matters": "Online Context Distillation 降低了定制模型的门槛，小团队也能训练专属 AI",
-      "content_angle": "写 Online Context Distillation 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
+      "engage_url": "https://huggingface.co/papers/2612.28106",
+      "why_it_matters": "DECIDE Benchmark 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 DECIDE Benchmark，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 7,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 16
+      },
+      "scraped_at": "2026-12-19T01:50:09.658901+00:00"
+    },
+    {
+      "id": "c9a6e12612b8",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.28814",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.28814",
+      "why_it_matters": "FaithProfile-Bench 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 FaithProfile-Bench，发帖「一句话看懂今天的 AI 论文」",
       "scores": {
         "knowledge_value": 5,
         "marketing_value": 5,
@@ -1297,44 +1257,12 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:06.516933+00:00"
+      "scraped_at": "2026-12-19T01:50:09.659051+00:00"
     },
     {
-      "id": "69f9caf78900",
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-      "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search,…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent",
-        "Search"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.26861",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.26861",
-      "why_it_matters": "WebSearchActions 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 WebSearchActions 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 5,
-        "total": 16
-      },
-      "scraped_at": "2026-12-18T01:54:06.517008+00:00"
-    },
-    {
-      "id": "69b705cd87f1",
-      "title": "Zaneris/passenger",
-      "summary": "[C#] A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and… · 386 stars today",
+      "id": "0183592d3b45",
+      "title": "Leonxlnx/cinetic",
+      "summary": "[TypeScript] Cinematic launch films and motion design from code, directed by your coding agent. · 677 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1343,12 +1271,12 @@
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://github.com/Zaneris/passenger",
+      "read_url": "https://github.com/Leonxlnx/cinetic",
       "try_url": "",
-      "fork_url": "https://github.com/Zaneris/passenger",
-      "engage_url": "https://github.com/Zaneris/passenger/discussions",
-      "why_it_matters": "passenger 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "写一篇 passenger 的安装和上手教程，发帖「这个开源项目值得试」",
+      "fork_url": "https://github.com/Leonxlnx/cinetic",
+      "engage_url": "https://github.com/Leonxlnx/cinetic/discussions",
+      "why_it_matters": "cinetic 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 cinetic 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 7,
@@ -1356,25 +1284,88 @@
         "engageability": 3,
         "total": 16
       },
-      "scraped_at": "2026-12-18T01:54:08.092196+00:00"
+      "scraped_at": "2026-12-19T01:50:10.281736+00:00"
     },
     {
-      "id": "bcd97bd83dff",
-      "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
-      "summary": "Kinematic motion generators learn the motion manifold of captured data, yet their residual errors surface as motion that no body could perform. Physics-based tracking executes generated motion on a…",
+      "id": "ff87a02a9c20",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Policy"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.23707",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.23707",
+      "why_it_matters": "Playing the Long Game 关系到 AI 能不能被安全使用，这是行业的底线问题",
+      "content_angle": "用通俗语言解读 Playing the Long Game，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 5,
+        "total": 14
+      },
+      "scraped_at": "2026-12-19T01:50:09.658167+00:00"
+    },
+    {
+      "id": "c07784faf189",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional…",
       "source": "hf_papers",
       "tags": [
         "model"
       ],
       "geo_tags": [],
       "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2612.26671",
+      "topic_tags": [
+        "Robotics",
+        "Benchmark"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.29393",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.26671",
-      "why_it_matters": "PMM 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 PMM，发帖「一句话看懂今天的 AI 论文」",
+      "engage_url": "https://huggingface.co/papers/2612.29393",
+      "why_it_matters": "Benchmarking Embodied Fluid… 提供了新的评估标准，帮助判断哪些模型真正好用",
+      "content_angle": "用通俗语言解读 Benchmarking Embodied Fluid…，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 5,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-19T01:50:09.658571+00:00"
+    },
+    {
+      "id": "49ac2568018a",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Video"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.29445",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.29445",
+      "why_it_matters": "OctoPhys 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "拿 OctoPhys 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 5,
@@ -1382,12 +1373,42 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-18T01:54:06.515892+00:00"
+      "scraped_at": "2026-12-19T01:50:09.658988+00:00"
     },
     {
-      "id": "129f39a72b0e",
-      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
-      "summary": "In GNSS-denied road tunnels, LiDAR-Inertial Odometry (LIO) faces high vehicle speeds, severe geometric degeneracy along the tunnel extension direction, and dense dynamic traffic, which often cause…",
+      "id": "0eb76dd30c8b",
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [
+        "US"
+      ],
+      "entity_tags": [],
+      "topic_tags": [
+        "Image"
+      ],
+      "read_url": "https://huggingface.co/papers/2612.29437",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.29437",
+      "why_it_matters": "Joint Discrete Diffusion 降低了视觉内容创作门槛，非设计师也能做出专业素材",
+      "content_angle": "拿 Joint Discrete Diffusion 生成一组作品截图，发帖「AI 做的图/视频能到什么水平了」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-19T01:50:09.659202+00:00"
+    },
+    {
+      "id": "cd2cf04b7caa",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by…",
       "source": "hf_papers",
       "tags": [
         "model"
@@ -1397,12 +1418,12 @@
       ],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2612.26110",
+      "read_url": "https://huggingface.co/papers/2612.27545",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.26110",
-      "why_it_matters": "AA-LIO 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 AA-LIO，发帖「一句话看懂今天的 AI 论文」",
+      "engage_url": "https://huggingface.co/papers/2612.27545",
+      "why_it_matters": "ULoC 是可以直接用的工具，能立刻提升你的工作效率",
+      "content_angle": "实测 ULoC 做一个具体任务，发帖「这个 AI 工具能帮你省多少时间」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 5,
@@ -1410,102 +1431,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-18T01:54:06.516056+00:00"
-    },
-    {
-      "id": "dd7cfb1e1fde",
-      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
-      "summary": "Power Law Graph Attention forms a query Gram matrix by contracting the token index. We use OpenAI's Euclidean and arithmetic tensor geometries to study how to recover X^T Y from the polarized Gram…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [
-        "US",
-        "Europe"
-      ],
-      "entity_tags": [
-        "OpenAI"
-      ],
-      "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2612.25854",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25854",
-      "why_it_matters": "Tensor Restriction and… 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
-      "content_angle": "用通俗语言解读 Tensor Restriction and…，发帖「一句话看懂今天的 AI 论文」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-18T01:54:06.516368+00:00"
-    },
-    {
-      "id": "b5c8438173ea",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In…",
-      "source": "hf_papers",
-      "tags": [
-        "model",
-        "tool"
-      ],
-      "geo_tags": [
-        "US"
-      ],
-      "entity_tags": [],
-      "topic_tags": [
-        "Agent"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.25282",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.25282",
-      "why_it_matters": "RoVeRSI 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 RoVeRSI 自动完成任务的过程，发帖「AI 自动化实操演示」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-18T01:54:06.516461+00:00"
-    },
-    {
-      "id": "17cc00ef5450",
-      "title": "Fast Weight External Memory",
-      "summary": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for…",
-      "source": "hf_papers",
-      "tags": [
-        "model"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [
-        "Infra"
-      ],
-      "read_url": "https://huggingface.co/papers/2612.27029",
-      "try_url": "",
-      "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.27029",
-      "why_it_matters": "Fast Weight External Memory 证明小模型也能跑出好效果，本地部署成本大幅降低",
-      "content_angle": "写 Fast Weight External Memory 的微调教程，发帖「手把手教你训练自己的 AI 模型」",
-      "scores": {
-        "knowledge_value": 5,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-18T01:54:06.516869+00:00"
+      "scraped_at": "2026-12-19T01:50:09.659335+00:00"
     },
     {
       "id": "90eb2a5bd08d",
       "title": "mattpocock/skills",
-      "summary": "[Shell] Skills for Real Engineers. Straight from my .agents directory. · 1,347 stars today",
+      "summary": "[Shell] Skills for Real Engineers. Straight from my .agents directory. · 1,243 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1527,39 +1458,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-18T01:54:08.090374+00:00"
-    },
-    {
-      "id": "c7773364c983",
-      "title": "shanraisshan/claude-code-best-practice",
-      "summary": "[HTML] from vibe coding to agentic engineering - practice makes claude perfect · 1,265 stars today",
-      "source": "github",
-      "tags": [
-        "repo",
-        "tool"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "try_url": "",
-      "fork_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "engage_url": "https://github.com/shanraisshan/claude-code-best-practice/discussions",
-      "why_it_matters": "claude-code-best-practice 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 claude-code-best-practice 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 5,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-18T01:54:08.090628+00:00"
+      "scraped_at": "2026-12-19T01:50:10.281283+00:00"
     },
     {
       "id": "47df6af5c0e0",
       "title": "google-gemini/gemini-skills",
-      "summary": "[Python] Skills for the Gemini API, SDK and model/agent interactions · 265 stars today",
+      "summary": "[Python] Skills for the Gemini API, SDK and model/agent interactions · 718 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1581,38 +1485,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-18T01:54:08.090867+00:00"
+      "scraped_at": "2026-12-19T01:50:10.282825+00:00"
     },
     {
-      "id": "8110cfa7423e",
-      "title": "aquasecurity/trivy",
-      "summary": "[Go] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more · 369 stars today",
-      "source": "github",
-      "tags": [
-        "repo"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/aquasecurity/trivy",
-      "try_url": "",
-      "fork_url": "https://github.com/aquasecurity/trivy",
-      "engage_url": "https://github.com/aquasecurity/trivy/discussions",
-      "why_it_matters": "trivy 正在改变写代码的方式——速度和质量都在跃升",
-      "content_angle": "用 trivy 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 3,
-        "forkability": 5,
-        "engageability": 3,
-        "total": 14
-      },
-      "scraped_at": "2026-12-18T01:54:08.091958+00:00"
-    },
-    {
-      "id": "942e7d1866e1",
-      "title": "BitterSecurity/Decepticon",
-      "summary": "[Python] Autonomous Hacking Agent for Red Team · 1,419 stars today",
+      "id": "c7773364c983",
+      "title": "shanraisshan/claude-code-best-practice",
+      "summary": "[HTML] from vibe coding to agentic engineering - practice makes claude perfect · 1,184 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1621,12 +1499,12 @@
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://github.com/BitterSecurity/Decepticon",
+      "read_url": "https://github.com/shanraisshan/claude-code-best-practice",
       "try_url": "",
-      "fork_url": "https://github.com/BitterSecurity/Decepticon",
-      "engage_url": "https://github.com/BitterSecurity/Decepticon/discussions",
-      "why_it_matters": "Decepticon 让 AI 从「回答问题」进化到「自动干活」，效率提升是量级的",
-      "content_angle": "录制 Decepticon 自动完成任务的过程，发帖「AI 自动化实操演示」",
+      "fork_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "engage_url": "https://github.com/shanraisshan/claude-code-best-practice/discussions",
+      "why_it_matters": "claude-code-best-practice 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 claude-code-best-practice 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 5,
@@ -1634,12 +1512,12 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-18T01:54:08.092465+00:00"
+      "scraped_at": "2026-12-19T01:50:10.283375+00:00"
     },
     {
       "id": "88767f3d91d6",
       "title": "obra/superpowers",
-      "summary": "[Shell] An agentic skills framework & software development methodology that works. · 571 stars today",
+      "summary": "[Shell] An agentic skills framework & software development methodology that works. · 712 stars today",
       "source": "github",
       "tags": [
         "repo",
@@ -1661,27 +1539,77 @@
         "engageability": 3,
         "total": 14
       },
-      "scraped_at": "2026-12-18T01:54:08.092734+00:00"
+      "scraped_at": "2026-12-19T01:50:10.283676+00:00"
     },
     {
-      "id": "0705b4a5b89a",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems…",
+      "id": "e611fd21764d",
+      "title": "fastrepl/anarlog",
+      "summary": "[Rust] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. · 24 stars today",
+      "source": "github",
+      "tags": [
+        "repo"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/fastrepl/anarlog",
+      "try_url": "",
+      "fork_url": "https://github.com/fastrepl/anarlog",
+      "engage_url": "https://github.com/fastrepl/anarlog/discussions",
+      "why_it_matters": "anarlog 是开源的，意味着任何人都可以免费使用、修改和部署",
+      "content_angle": "在本地跑一下 anarlog，截图发帖「用自己电脑跑 AI 是什么体验」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 5,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-19T01:50:10.284243+00:00"
+    },
+    {
+      "id": "8110cfa7423e",
+      "title": "aquasecurity/trivy",
+      "summary": "[Go] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more · 323 stars today",
+      "source": "github",
+      "tags": [
+        "repo"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/aquasecurity/trivy",
+      "try_url": "",
+      "fork_url": "https://github.com/aquasecurity/trivy",
+      "engage_url": "https://github.com/aquasecurity/trivy/discussions",
+      "why_it_matters": "trivy 正在改变写代码的方式——速度和质量都在跃升",
+      "content_angle": "用 trivy 完成一个实际任务，录屏发帖「AI 写代码 vs 人写代码」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 3,
+        "forkability": 5,
+        "engageability": 3,
+        "total": 14
+      },
+      "scraped_at": "2026-12-19T01:50:10.284498+00:00"
+    },
+    {
+      "id": "8d3aed4e9a7f",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge…",
       "source": "hf_papers",
       "tags": [
         "model"
       ],
-      "geo_tags": [
-        "US"
-      ],
+      "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://huggingface.co/papers/2612.27220",
+      "read_url": "https://huggingface.co/papers/2612.27739",
       "try_url": "",
       "fork_url": "",
-      "engage_url": "https://huggingface.co/papers/2612.27220",
-      "why_it_matters": "DeFormer 让 AI 能同时处理文本、图像、语音，应用场景扩大了",
-      "content_angle": "用通俗语言解读 DeFormer，发帖「一句话看懂今天的 AI 论文」",
+      "engage_url": "https://huggingface.co/papers/2612.27739",
+      "why_it_matters": "BSM Atlas 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "写一篇 BSM Atlas 的安装和上手教程，发帖「这个开源项目值得试」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 3,
@@ -1689,12 +1617,38 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-18T01:54:06.517071+00:00"
+      "scraped_at": "2026-12-19T01:50:09.658392+00:00"
+    },
+    {
+      "id": "dd83cfdccec4",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when…",
+      "source": "hf_papers",
+      "tags": [
+        "model"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://huggingface.co/papers/2612.28870",
+      "try_url": "",
+      "fork_url": "",
+      "engage_url": "https://huggingface.co/papers/2612.28870",
+      "why_it_matters": "PhyState 代表了 AI 研究的最新方向，可能影响未来几个月的产品迭代",
+      "content_angle": "用通俗语言解读 PhyState，发帖「一句话看懂今天的 AI 论文」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 12
+      },
+      "scraped_at": "2026-12-19T01:50:09.659256+00:00"
     },
     {
       "id": "ded703883ed8",
       "title": "openai/plugins",
-      "summary": "[JavaScript] OpenAI Plugins · 1,248 stars today",
+      "summary": "[JavaScript] OpenAI Plugins · 1,136 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1715,12 +1669,12 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-18T01:54:08.089996+00:00"
+      "scraped_at": "2026-12-19T01:50:10.282156+00:00"
     },
     {
-      "id": "282e8792ad15",
-      "title": "danieldaeschle/rusty-teams",
-      "summary": "[Rust] A fast, native Microsoft Teams chat client. · 670 stars today",
+      "id": "612c1f72a549",
+      "title": "php/php-src",
+      "summary": "[C] The PHP Interpreter · 24 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1728,12 +1682,12 @@
       "geo_tags": [],
       "entity_tags": [],
       "topic_tags": [],
-      "read_url": "https://github.com/danieldaeschle/rusty-teams",
+      "read_url": "https://github.com/php/php-src",
       "try_url": "",
-      "fork_url": "https://github.com/danieldaeschle/rusty-teams",
-      "engage_url": "https://github.com/danieldaeschle/rusty-teams/discussions",
-      "why_it_matters": "rusty-teams 正在 GitHub 上快速增长，说明开发者有真实需求",
-      "content_angle": "写一篇 rusty-teams 的安装和上手教程，发帖「这个开源项目值得试」",
+      "fork_url": "https://github.com/php/php-src",
+      "engage_url": "https://github.com/php/php-src/discussions",
+      "why_it_matters": "php-src 正在 GitHub 上快速增长，说明开发者有真实需求",
+      "content_angle": "写一篇 php-src 的安装和上手教程，发帖「这个开源项目值得试」",
       "scores": {
         "knowledge_value": 3,
         "marketing_value": 3,
@@ -1741,38 +1695,12 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-18T01:54:08.091144+00:00"
-    },
-    {
-      "id": "cc7b17b83f19",
-      "title": "gofiber/fiber",
-      "summary": "[Go] ⚡️ Express inspired web framework written in Go · 385 stars today",
-      "source": "github",
-      "tags": [
-        "repo"
-      ],
-      "geo_tags": [],
-      "entity_tags": [],
-      "topic_tags": [],
-      "read_url": "https://github.com/gofiber/fiber",
-      "try_url": "",
-      "fork_url": "https://github.com/gofiber/fiber",
-      "engage_url": "https://github.com/gofiber/fiber/discussions",
-      "why_it_matters": "fiber 是可以直接用的工具，能立刻提升你的工作效率",
-      "content_angle": "写一篇 fiber 的安装和上手教程，发帖「这个开源项目值得试」",
-      "scores": {
-        "knowledge_value": 3,
-        "marketing_value": 3,
-        "forkability": 3,
-        "engageability": 3,
-        "total": 12
-      },
-      "scraped_at": "2026-12-18T01:54:08.091447+00:00"
+      "scraped_at": "2026-12-19T01:50:10.282536+00:00"
     },
     {
       "id": "59df62160b91",
       "title": "commaai/openpilot",
-      "summary": "[Python] openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. · 218 stars today",
+      "summary": "[Python] openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. · 719 stars today",
       "source": "github",
       "tags": [
         "repo"
@@ -1793,7 +1721,59 @@
         "engageability": 3,
         "total": 12
       },
-      "scraped_at": "2026-12-18T01:54:08.091702+00:00"
+      "scraped_at": "2026-12-19T01:50:10.283100+00:00"
+    },
+    {
+      "id": "3fad115ea6fd",
+      "title": "unitycatalog/unitycatalog",
+      "summary": "[Java] Open, Multi-modal Catalog for Data & AI · 68 stars today",
+      "source": "github",
+      "tags": [
+        "repo"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/unitycatalog/unitycatalog",
+      "try_url": "",
+      "fork_url": "https://github.com/unitycatalog/unitycatalog",
+      "engage_url": "https://github.com/unitycatalog/unitycatalog/discussions",
+      "why_it_matters": "unitycatalog 正在 GitHub 上快速增长，说明开发者有真实需求",
+      "content_angle": "写一篇 unitycatalog 的安装和上手教程，发帖「这个开源项目值得试」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 12
+      },
+      "scraped_at": "2026-12-19T01:50:10.283940+00:00"
+    },
+    {
+      "id": "dbaf47c12084",
+      "title": "vllm-project/vllm-ascend",
+      "summary": "[Python] Community maintained hardware plugin for vLLM on Huawei Ascend · 22 stars today",
+      "source": "github",
+      "tags": [
+        "repo"
+      ],
+      "geo_tags": [],
+      "entity_tags": [],
+      "topic_tags": [],
+      "read_url": "https://github.com/vllm-project/vllm-ascend",
+      "try_url": "",
+      "fork_url": "https://github.com/vllm-project/vllm-ascend",
+      "engage_url": "https://github.com/vllm-project/vllm-ascend/discussions",
+      "why_it_matters": "vllm-ascend 正在 GitHub 上快速增长，说明开发者有真实需求",
+      "content_angle": "写一篇 vllm-ascend 的安装和上手教程，发帖「这个开源项目值得试」",
+      "scores": {
+        "knowledge_value": 3,
+        "marketing_value": 3,
+        "forkability": 3,
+        "engageability": 3,
+        "total": 12
+      },
+      "scraped_at": "2026-12-19T01:50:10.284783+00:00"
     }
   ]
 }
